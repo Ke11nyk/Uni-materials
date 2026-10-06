@@ -1,0 +1,689 @@
+task_id,device_id,device_name,device_model,nozzle_mm,design_id,design_title,start_time,status_code,status,label_failed,project_name,layer_height_mm,walls,infill_pct,plate_index,bed_type,print_mode,planned_weight_g,planned_length_mm,n_filaments,multicolor,primary_filament,filament_types,start_hour,start_weekday,LEAK_cost_time_s,LEAK_duration_s,LEAK_end_time,LEAK_feedback_status
+1062008211,P1S-01,P1S-01,P1S,0.4,,,2026-07-02T09:14:33Z,2,finished,0.0,job_001,,,,1,textured_plate,cloud_file,9.71,318,1,0,PETG,PETG,9,3,2026,2126.0,2026-07-02T09:49:59Z,2
+1062164999,P1S-01,P1S-01,P1S,0.4,,,2026-07-02T11:07:44Z,2,finished,0.0,job_002,,,,2,textured_plate,cloud_file,8.69,285,1,0,PETG,PETG,11,3,1937,2062.0,2026-07-02T11:42:06Z,2
+1062165774,P2S-01,P2S-01,P2S,0.4,,,2026-07-02T11:08:15Z,2,finished,0.0,job_002,,,,1,textured_plate,cloud_file,8.83,289,1,0,PETG,PETG,11,3,2049,2111.0,2026-07-02T11:43:26Z,2
+1062172508,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-02T11:12:42Z,2,finished,0.0,job_002,,,,1,textured_plate,cloud_file,0.54,18,1,0,PETG,PETG,11,3,552,638.0,2026-07-02T11:23:20Z,2
+1062221774,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-02T11:44:02Z,2,finished,0.0,job_002,,,,1,textured_plate,cloud_file,8.94,293,1,0,PETG,PETG,11,3,2199,2196.0,2026-07-02T12:20:38Z,2
+1062320383,P1S-01,P1S-01,P1S,0.4,,,2026-07-02T12:41:29Z,3,failed_or_cancelled,1.0,job_003,,,,1,textured_plate,cloud_file,34.08,1116,1,0,PETG,PETG,12,3,5289,451.0,2026-07-02T12:49:00Z,2
+1062336062,P2S-01,P2S-01,P2S,0.4,,,2026-07-02T12:49:52Z,3,failed_or_cancelled,1.0,job_001,,,,1,textured_plate,cloud_file,53.0,1735,1,0,PETG,PETG,12,3,8944,42.0,2026-07-02T12:50:34Z,2
+1062337685,P2S-01,P2S-01,P2S,0.4,,,2026-07-02T12:50:42Z,2,finished,0.0,job_001,,,,1,textured_plate,cloud_file,26.5,868,1,0,PETG,PETG,12,3,4725,4818.0,2026-07-02T14:11:00Z,2
+1062338539,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-02T12:51:10Z,2,finished,0.0,job_001,,,,1,textured_plate,cloud_file,26.6,871,1,0,PETG,PETG,12,3,5494,5630.0,2026-07-02T14:25:00Z,2
+1062339759,A1-01,A1-01,A1,0.4,,,2026-07-02T12:51:50Z,2,finished,0.0,job_003,,,,1,textured_plate,cloud_file,34.07,1115,1,0,PETG,PETG,12,3,6739,6693.0,2026-07-02T14:43:23Z,2
+1062384548,P1S-01,P1S-01,P1S,0.4,,,2026-07-02T13:15:25Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,0.77,26,1,0,TPU,TPU,13,3,881,894.0,2026-07-02T13:30:19Z,2
+1062438927,P1S-01,P1S-01,P1S,0.4,,,2026-07-02T13:43:11Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,14.12,473,1,0,TPU,TPU,13,3,3237,3450.0,2026-07-02T14:40:41Z,2
+1062451045,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-02T13:49:19Z,2,finished,0.0,job_004,,,,1,textured_plate,cloud_file,14.51,475,1,0,PETG,PETG,13,3,2731,2785.0,2026-07-02T14:35:44Z,2
+1062452171,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-02T13:49:51Z,2,finished,0.0,job_001,,,,1,textured_plate,cloud_file,26.6,871,1,0,PETG,PETG,13,3,5494,4754.0,2026-07-02T15:09:05Z,2
+1062542948,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-02T14:33:49Z,3,failed_or_cancelled,1.0,job_005,,,,1,textured_plate,cloud_file,28.09,919,1,0,PETG,PETG,14,3,5745,18.0,2026-07-02T14:34:07Z,2
+1062594238,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-02T14:57:45Z,2,finished,0.0,job_004,,,,1,textured_plate,cloud_file,3.68,121,1,0,PETG,PETG,14,3,1381,1407.0,2026-07-02T15:21:12Z,2
+1062727450,P1S-01,P1S-01,P1S,0.4,,,2026-07-02T15:58:58Z,2,finished,0.0,job_006,,,,1,textured_plate,cloud_file,2.09,70,1,0,TPU,TPU,15,3,1020,1028.0,2026-07-02T16:16:06Z,2
+1062850779,P1S-01,P1S-01,P1S,0.4,D001,D001,2026-07-02T16:55:56Z,2,finished,0.0,job_007,,,,1,textured_plate,cloud_file,34.92,1171,1,0,TPU,TPU,16,3,7494,8083.0,2026-07-02T19:10:39Z,2
+1064313999,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-03T08:34:52Z,3,failed_or_cancelled,1.0,job_008,,,,1,textured_plate,cloud_file,27.82,911,1,0,PETG,PETG,8,4,5652,1185.0,2026-07-03T08:54:37Z,2
+1064343016,A1-01,A1-01,A1,0.4,,,2026-07-03T08:58:10Z,2,finished,0.0,job_009,,,,1,textured_plate,cloud_file,28.25,925,1,0,PETG,PETG,8,4,5958,5504.0,2026-07-03T10:29:54Z,2
+1064402045,A1mini-01,A1mini-01,A1 mini,0.4,D001,D001,2026-07-03T09:44:55Z,2,finished,0.0,job_007,,,,1,textured_plate,cloud_file,34.01,1114,1,0,PETG,PETG,9,4,7709,8352.0,2026-07-03T12:04:07Z,2
+1064421173,P1S-01,P1S-01,P1S,0.4,,,2026-07-03T09:59:40Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,9,4,2805,2941.0,2026-07-03T10:48:41Z,2
+1064598174,A1mini-05,A1mini-05,A1 mini,0.6,D002,D002,2026-07-03T12:00:00Z,2,finished,0.0,job_010,,,,1,textured_plate,cloud_file,20.0,655,1,0,PETG,PETG,12,4,10963,11401.0,2026-07-03T15:10:01Z,2
+1064741141,P1S-01,P1S-01,P1S,0.4,,,2026-07-03T13:18:22Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,13,4,2805,2775.0,2026-07-03T14:04:37Z,2
+1064776208,A1-01,A1-01,A1,0.4,,,2026-07-03T13:36:09Z,2,finished,0.0,job_011,,,,1,textured_plate,cloud_file,27.84,911,1,0,PETG,PETG,13,4,5820,5729.0,2026-07-03T15:11:38Z,2
+1064838595,P1S-01,P1S-01,P1S,0.4,,,2026-07-03T14:06:36Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,14,4,2805,2922.0,2026-07-03T14:55:18Z,2
+1064994438,A1mini-05,A1mini-05,A1 mini,0.6,D002,D002,2026-07-03T15:19:12Z,2,finished,0.0,job_010,,,,2,textured_plate,cloud_file,0.48,16,1,0,PETG,PETG,15,4,833,706.0,2026-07-03T15:30:58Z,2
+1065047058,P1S-01,P1S-01,P1S,0.4,,,2026-07-03T15:43:18Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,15,4,2805,228165.0,2026-07-06T07:06:03Z,2
+1065047344,A1mini-05,A1mini-05,A1 mini,0.6,D002,D002,2026-07-03T15:43:26Z,2,finished,0.0,job_010,,,,3,textured_plate,cloud_file,0.51,17,1,0,PETG,PETG,15,4,833,743.0,2026-07-03T15:55:49Z,2
+1065075938,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-03T15:56:37Z,3,failed_or_cancelled,1.0,job_011,,,,1,textured_plate,cloud_file,24.8,811,1,0,PETG,PETG,15,4,4491,228835.0,2026-07-06T07:30:32Z,2
+1065076250,A1-01,A1-01,A1,0.4,D002,D002,2026-07-03T15:56:46Z,2,finished,0.0,job_010,,,,3,textured_plate,cloud_file,0.51,17,1,0,PETG,PETG,15,4,832,962.0,2026-07-03T16:12:48Z,2
+1071107004,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-06T08:15:13Z,3,failed_or_cancelled,1.0,job_012,,,,1,textured_plate,cloud_file,28.61,936,1,0,PETG,PETG,8,0,5795,336.0,2026-07-06T08:20:49Z,2
+1071248450,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-06T10:09:22Z,2,finished,0.0,job_013,,,,1,textured_plate,cloud_file,177.04,5796,1,0,PETG,PETG,10,0,25972,25165.0,2026-07-06T17:08:47Z,2
+1071334911,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-06T11:11:09Z,2,finished,0.0,job_014,,,,1,textured_plate,cloud_file,28.38,928,1,0,PETG,PETG,11,0,5724,4868.0,2026-07-06T12:32:17Z,2
+1071491521,P1S-01,P1S-01,P1S,0.4,,,2026-07-06T12:47:03Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,12,0,2755,2778.0,2026-07-06T13:33:21Z,2
+1071493671,P2S-01,P2S-01,P2S,0.4,,,2026-07-06T12:48:14Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.51,900,1,0,PETG,PETG,12,0,2803,2901.0,2026-07-06T13:36:35Z,2
+1071845179,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-06T15:41:45Z,2,finished,0.0,job_015,,,,1,textured_plate,cloud_file,24.97,818,1,0,PETG,PETG,15,0,4510,4601.0,2026-07-06T16:58:26Z,2
+1071887784,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-06T16:01:23Z,2,finished,0.0,job_016,,,,1,textured_plate,cloud_file,62.16,2035,1,0,PETG,PETG,16,0,8973,9024.0,2026-07-06T18:31:47Z,2
+1073431761,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-07T07:53:17Z,2,finished,0.0,job_017,,,,1,textured_plate,cloud_file,3.24,106,1,0,PETG,PETG,7,1,900,956.0,2026-07-07T08:09:13Z,2
+1073469632,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-07T08:25:11Z,3,failed_or_cancelled,1.0,job_018,,,,1,textured_plate,cloud_file,25.19,825,1,0,PETG,PETG,8,1,4550,250.0,2026-07-07T08:29:21Z,2
+1073475081,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-07T08:29:38Z,2,finished,0.0,job_017,,,,1,textured_plate,cloud_file,3.62,118,1,0,PETG,PETG,8,1,951,948.0,2026-07-07T08:45:26Z,2
+1073520562,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-07T09:07:10Z,2,finished,0.0,job_017,,,,1,textured_plate,cloud_file,3.6,118,1,0,PETG,PETG,9,1,948,941.0,2026-07-07T09:22:51Z,2
+1073594879,P2S-01,P2S-01,P2S,0.4,,,2026-07-07T10:04:44Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.51,900,1,0,PETG,PETG,10,1,2803,2986.0,2026-07-07T10:54:30Z,2
+1073595493,P1S-01,P1S-01,P1S,0.4,,,2026-07-07T10:05:11Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,10,1,2755,2792.0,2026-07-07T10:51:43Z,2
+1073647622,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-07T10:42:42Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,27.25,892,1,0,PETG,PETG,10,1,5242,4778.0,2026-07-07T12:02:20Z,2
+1073654051,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-07T10:47:13Z,2,finished,0.0,job_020,,,,2,textured_plate,cloud_file,67.22,2200,1,0,PETG,PETG,10,1,11062,10914.0,2026-07-07T13:49:07Z,2
+1073725534,A1-01,A1-01,A1,0.4,,,2026-07-07T11:34:06Z,3,failed_or_cancelled,1.0,job_017,,,,1,textured_plate,cloud_file,15.26,500,1,0,PETG,PETG,11,1,4042,138.0,2026-07-07T11:36:24Z,2
+1073826593,A1-01,A1-01,A1,0.4,,,2026-07-07T12:33:17Z,2,finished,0.0,job_021,,,,1,textured_plate,cloud_file,17.73,581,1,0,PETG,PETG,12,1,4563,4412.0,2026-07-07T13:46:49Z,2
+1073896168,P2S-01,P2S-01,P2S,0.4,D003,D003,2026-07-07T13:10:57Z,2,finished,0.0,job_022,,,,1,textured_plate,cloud_file,52.57,1721,1,0,PETG,PETG,13,1,7218,7427.0,2026-07-07T15:14:44Z,2
+1074167127,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-07T15:22:01Z,2,finished,0.0,job_023,,,,1,textured_plate,cloud_file,6.69,219,1,0,PETG,PETG,15,1,2296,2233.0,2026-07-07T15:59:14Z,2
+1074212477,P2S-01,P2S-01,P2S,0.4,D004,D004,2026-07-07T15:42:40Z,2,finished,0.0,"0.2mm layer, 2 walls, 15% infill",0.2,2.0,15.0,1,textured_plate,cloud_file,7.32,240,1,0,PETG,PETG,15,1,2923,3108.0,2026-07-07T16:34:28Z,2
+1074346732,P2S-01,P2S-01,P2S,0.4,D004,D004,2026-07-07T16:45:05Z,2,finished,0.0,"0.2mm layer, 2 walls, 15% infill",0.2,2.0,15.0,1,textured_plate,cloud_file,6.78,222,1,0,PETG,PETG,16,1,2728,2885.0,2026-07-07T17:33:10Z,2
+1074380986,P1S-01,P1S-01,P1S,0.4,,,2026-07-07T17:01:07Z,2,finished,0.0,job_024,,,,1,textured_plate,cloud_file,155.43,5088,1,0,PETG,PETG,17,1,24187,26025.0,2026-07-08T00:14:52Z,2
+1075840216,P1S-01,P1S-01,P1S,0.4,,,2026-07-08T08:29:14Z,2,finished,0.0,job_025,,,,1,textured_plate,cloud_file,69.38,2271,1,0,PETG,PETG,8,2,12087,12478.0,2026-07-08T11:57:12Z,2
+1075932440,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-08T09:42:23Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,4.24,139,1,0,PETG,PETG,9,2,2208,2135.0,2026-07-08T10:17:58Z,2
+1075942702,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-08T09:49:55Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,6.1,200,1,0,PETG,PETG,9,2,1422,1480.0,2026-07-08T10:14:35Z,2
+1075985230,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-08T10:20:58Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,26.04,852,1,0,PETG,PETG,10,2,4669,4710.0,2026-07-08T11:39:28Z,2
+1076122114,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-08T11:50:21Z,2,finished,0.0,job_027,,,,1,textured_plate,cloud_file,44.48,1456,1,0,PETG,PETG,11,2,10829,10833.0,2026-07-08T14:50:54Z,2
+1076183515,P1S-01,P1S-01,P1S,0.4,,,2026-07-08T12:25:40Z,2,finished,0.0,job_028,,,,2,textured_plate,cloud_file,133.6,4374,1,0,PETG,PETG,12,2,13090,13359.0,2026-07-08T16:08:19Z,2
+1076184260,P2S-01,P2S-01,P2S,0.4,,,2026-07-08T12:26:06Z,2,finished,0.0,job_028,,,,1,textured_plate,cloud_file,120.51,3945,1,0,PETG,PETG,12,2,11489,11819.0,2026-07-08T15:43:05Z,2
+1076368402,A1mini-05,A1mini-05,A1 mini,0.6,D003,D003,2026-07-08T14:00:57Z,2,finished,0.0,job_022,,,,1,textured_plate,cloud_file,52.67,1723,1,0,PETG,PETG,14,2,8808,9021.0,2026-07-08T16:31:18Z,2
+1076579157,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-08T15:39:40Z,2,finished,0.0,job_029,,,,1,textured_plate,cloud_file,9.03,296,1,0,PETG,PETG,15,2,2151,2202.0,2026-07-08T16:16:22Z,2
+1076885052,A1-01,A1-01,A1,0.4,,,2026-07-08T18:01:13Z,3,failed_or_cancelled,1.0,job_026,,,,1,textured_plate,cloud_file,50.16,1642,1,0,PETG,PETG,18,2,11245,53.0,2026-07-08T18:02:06Z,2
+1076903310,P1S-01,P1S-01,P1S,0.4,D005,D005,2026-07-08T18:09:56Z,2,finished,0.0,job_030,,,,1,textured_plate,cloud_file,197.75,6473,1,0,PETG,PETG,18,2,40120,42696.0,2026-07-09T06:01:32Z,2
+1076905923,A1-01,A1-01,A1,0.4,,,2026-07-08T18:11:10Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,50.16,1642,1,0,PETG,PETG,18,2,11245,11106.0,2026-07-08T21:16:16Z,2
+1076952801,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-08T18:33:24Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,24.12,789,1,0,PETG,PETG,18,2,4247,4292.0,2026-07-08T19:44:56Z,2
+1078287036,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-09T09:21:33Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,36.18,1184,1,0,PETG,PETG,9,3,5807,5319.0,2026-07-09T10:50:12Z,2
+1078332780,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-09T09:56:21Z,2,finished,0.0,job_031,,,,1,textured_plate,cloud_file,25.5,835,1,0,PETG,PETG,9,3,4614,5187.0,2026-07-09T11:22:48Z,2
+1078356395,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-09T10:13:44Z,2,finished,0.0,job_032,,,,1,textured_plate,cloud_file,5.14,168,1,0,PETG,PETG,10,3,1055,1294.0,2026-07-09T10:35:18Z,2
+1078446567,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-09T11:16:01Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,6.2,202,1,0,PETG,PETG,11,3,2650,2553.0,2026-07-09T11:58:34Z,2
+1078450713,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-09T11:18:43Z,2,finished,0.0,job_020,,,,2,textured_plate,cloud_file,5.14,168,1,0,PETG,PETG,11,3,1588,1400.0,2026-07-09T11:42:03Z,2
+1078461186,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-09T11:25:22Z,3,failed_or_cancelled,1.0,job_033,,,,3,textured_plate,cloud_file,20.66,676,1,0,PETG,PETG,11,3,3115,423.0,2026-07-09T11:32:25Z,2
+1078463673,P2S-01,P2S-01,P2S,0.4,,,2026-07-09T11:26:55Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,96.44,3157,1,0,PETG,PETG,11,3,10270,10421.0,2026-07-09T14:20:36Z,2
+1078612465,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-09T12:52:13Z,2,finished,0.0,job_034,,,,1,textured_plate,cloud_file,7.64,250,1,0,PETG,PETG,12,3,1369,1407.0,2026-07-09T13:15:40Z,2
+1078710687,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-09T13:42:42Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,8.45,276,1,0,PETG,PETG,13,3,2741,2645.0,2026-07-09T14:26:47Z,2
+1078811611,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-09T14:31:18Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,6.4,209,1,0,PETG,PETG,14,3,2676,2505.0,2026-07-09T15:13:03Z,2
+1080708367,A1mini-01,A1mini-01,A1 mini,0.4,D004,D004,2026-07-10T09:46:04Z,2,finished,0.0,"0.2mm layer, 2 walls, 15% infill",0.2,2.0,15.0,1,textured_plate,cloud_file,6.44,211,1,0,PETG,PETG,9,4,2646,2720.0,2026-07-10T10:31:24Z,2
+1080753731,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-10T10:19:43Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,8.5,278,1,0,PETG,PETG,10,4,2747,2646.0,2026-07-10T11:03:49Z,2
+1080850222,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-10T11:24:25Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,6.53,214,1,0,PETG,PETG,11,4,2720,2584.0,2026-07-10T12:07:29Z,2
+1080928199,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-10T12:11:01Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,30.15,986,1,0,PETG,PETG,12,4,5992,6021.0,2026-07-10T13:51:22Z,2
+1080987535,P1S-01,P1S-01,P1S,0.4,,,2026-07-10T12:43:32Z,2,finished,0.0,job_035,,,,1,textured_plate,cloud_file,108.65,3643,1,0,TPU,TPU,12,4,17959,18829.0,2026-07-10T17:57:21Z,2
+1081001294,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-10T12:50:51Z,2,finished,0.0,job_026,,,,1,textured_plate,cloud_file,40.61,1329,1,0,PETG,PETG,12,4,9322,9328.0,2026-07-10T15:26:19Z,2
+1081110010,P2S-01,P2S-01,P2S,0.4,,,2026-07-10T13:46:27Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,87.87,2877,1,0,PETG,PETG,13,4,10997,9571.0,2026-07-10T16:25:58Z,2
+1081195268,A1-01,A1-01,A1,0.4,,,2026-07-10T14:27:41Z,3,failed_or_cancelled,1.0,job_036,,,,1,textured_plate,cloud_file,76.59,2507,1,0,PETG,PETG,14,4,13589,2069.0,2026-07-10T15:02:10Z,2
+1081248659,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-10T14:53:11Z,2,finished,0.0,job_037,,,,1,textured_plate,cloud_file,9.26,303,1,0,PETG,PETG,14,4,2851,2842.0,2026-07-10T15:40:33Z,2
+1081274421,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-10T15:05:18Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,73.57,2408,1,0,PETG,PETG,15,4,11321,9836.0,2026-07-10T17:49:14Z,2
+1081376818,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-10T15:53:11Z,2,finished,0.0,job_037,,,,1,textured_plate,cloud_file,40.74,1334,1,0,PETG,PETG,15,4,9657,9603.0,2026-07-10T18:33:14Z,2
+1081501471,P2S-01,P2S-01,P2S,0.4,,,2026-07-10T16:52:48Z,3,failed_or_cancelled,1.0,job_038,,,,1,textured_plate,cloud_file,112.0,3665,1,0,PETG,PETG,16,4,16126,228234.0,2026-07-13T08:16:42Z,2
+1081522228,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-10T17:02:48Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,39.35,1288,1,0,PETG,PETG,17,4,7272,7338.0,2026-07-10T19:05:06Z,2
+1081590050,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-10T17:35:49Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,34.58,1132,1,0,PETG,PETG,17,4,6668,6766.0,2026-07-10T19:28:35Z,2
+1081794797,A1-01,A1-01,A1,0.4,,,2026-07-10T19:18:45Z,2,finished,0.0,job_039,,,,1,textured_plate,cloud_file,30.22,989,1,0,PETG,PETG,19,4,4324,4351.0,2026-07-10T20:31:16Z,2
+1085909401,A1-01,A1-01,A1,0.4,,,2026-07-12T15:31:11Z,2,finished,0.0,job_040,,,,1,textured_plate,cloud_file,63.11,2066,1,0,PETG,PETG,15,6,8474,8461.0,2026-07-12T17:52:12Z,2
+1087523097,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-13T07:49:46Z,2,finished,0.0,job_041,,,,1,textured_plate,cloud_file,34.7,1136,1,0,PETG,PETG,7,0,6142,5713.0,2026-07-13T09:24:59Z,2
+1087538721,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-13T08:03:01Z,2,finished,0.0,job_042,,,,1,textured_plate,cloud_file,6.52,213,1,0,PETG,PETG,8,0,1843,1791.0,2026-07-13T08:32:52Z,2
+1087602652,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-13T08:55:28Z,2,finished,0.0,job_043,,,,2,textured_plate,cloud_file,7.45,244,1,0,PETG,PETG,8,0,1798,1648.0,2026-07-13T09:22:56Z,2
+1087637208,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-13T09:23:21Z,2,finished,0.0,job_043,,,,2,textured_plate,cloud_file,7.45,244,1,0,PETG,PETG,9,0,1798,1501.0,2026-07-13T09:48:22Z,2
+1087671195,A1-01,A1-01,A1,0.4,,,2026-07-13T09:49:18Z,2,finished,0.0,job_040,,,,1,textured_plate,cloud_file,69.35,2270,1,0,PETG,PETG,9,0,9055,9038.0,2026-07-13T12:19:56Z,2
+1087675826,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-13T09:52:49Z,2,finished,0.0,job_043,,,,2,textured_plate,cloud_file,7.66,257,1,0,TPU,TPU,9,0,2620,2717.0,2026-07-13T10:38:06Z,2
+1087724932,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-13T10:28:29Z,2,finished,0.0,job_042,,,,1,textured_plate,cloud_file,5.12,168,1,0,PETG,PETG,10,0,1779,1632.0,2026-07-13T10:55:41Z,2
+1087846382,A1mini-05,A1mini-05,A1 mini,0.6,D006,D006,2026-07-13T11:48:26Z,2,finished,0.0,"0.2mm layer, 2 walls, 15% infill",0.2,2.0,15.0,1,textured_plate,cloud_file,64.18,2101,1,0,PETG,PETG,11,0,10366,10183.0,2026-07-13T14:38:09Z,2
+1087870631,P2S-01,P2S-01,P2S,0.4,,,2026-07-13T12:02:50Z,2,finished,0.0,job_038,,,,1,textured_plate,cloud_file,102.73,3363,1,0,PETG,PETG,12,0,13807,12543.0,2026-07-13T15:31:53Z,2
+1087870911,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-13T12:02:59Z,3,failed_or_cancelled,1.0,job_037,,,,1,textured_plate,cloud_file,6.55,214,1,0,PETG,PETG,12,0,2770,810.0,2026-07-13T12:16:29Z,2
+1087895249,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-13T12:17:05Z,2,finished,0.0,job_037,,,,1,textured_plate,cloud_file,6.6,216,1,0,PETG,PETG,12,0,2775,2563.0,2026-07-13T12:59:48Z,2
+1087942682,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-13T12:43:32Z,2,finished,0.0,job_037,,,,1,textured_plate,cloud_file,9.3,304,1,0,PETG,PETG,12,0,2871,2793.0,2026-07-13T13:30:05Z,2
+1087981120,P1S-01,P1S-01,P1S,0.4,,,2026-07-13T13:04:08Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,37.89,1240,1,0,PETG,PETG,13,0,6740,7219.0,2026-07-13T15:04:27Z,2
+1088008062,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-13T13:18:06Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,34.1,1116,1,0,PETG,PETG,13,0,7375,7594.0,2026-07-13T15:24:40Z,2
+1088012536,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-13T13:20:24Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,6.52,213,1,0,PETG,PETG,13,0,2492,2371.0,2026-07-13T13:59:55Z,2
+1088080440,A1-01,A1-01,A1,0.4,,,2026-07-13T13:54:46Z,2,finished,0.0,job_045,,,,1,textured_plate,cloud_file,17.54,574,1,0,PETG,PETG,13,0,3114,3048.0,2026-07-13T14:45:34Z,2
+1088165368,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-13T14:35:57Z,2,finished,0.0,job_037,,,,1,textured_plate,cloud_file,6.67,218,1,0,PETG,PETG,14,0,2469,2407.0,2026-07-13T15:16:04Z,2
+1088265272,P1S-01,P1S-01,P1S,0.4,,,2026-07-13T15:21:56Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,41.85,1370,1,0,PETG,PETG,15,0,6836,7189.0,2026-07-13T17:21:45Z,2
+1088332296,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-13T15:52:26Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,3.38,111,1,0,PETG,PETG,15,0,987,1065.0,2026-07-13T16:10:11Z,2
+1088375382,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-13T16:11:59Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,3.38,111,1,0,PETG,PETG,16,0,988,441.0,2026-07-13T16:19:20Z,2
+1088410596,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-13T16:28:06Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,41.04,1344,1,0,PETG,PETG,16,0,9498,9668.0,2026-07-13T19:09:14Z,2
+1088423905,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-13T16:34:13Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,3.33,109,1,0,PETG,PETG,16,0,975,926.0,2026-07-13T16:49:39Z,2
+1088494901,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-13T17:06:55Z,2,finished,0.0,job_046,,,,1,textured_plate,cloud_file,2.86,93,1,0,PETG,PETG,17,0,1527,1304.0,2026-07-13T17:28:39Z,2
+1089891669,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-14T07:26:54Z,2,finished,0.0,job_047,,,,1,textured_plate,cloud_file,40.46,1324,1,0,PETG,PETG,7,1,7652,7741.0,2026-07-14T09:35:55Z,2
+1090014391,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-14T09:06:39Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,10.12,331,1,0,PETG,PETG,9,1,3420,3363.0,2026-07-14T10:02:42Z,2
+1090069224,P1S-01,P1S-01,P1S,0.4,,,2026-07-14T09:48:16Z,3,failed_or_cancelled,1.0,job_036,,,,1,textured_plate,cloud_file,39.55,1295,1,0,PETG,PETG,9,1,6452,250.0,2026-07-14T09:52:26Z,2
+1090072127,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-14T09:50:22Z,2,finished,0.0,job_048,,,,1,textured_plate,cloud_file,20.76,680,1,0,PETG,PETG,9,1,6021,5765.0,2026-07-14T11:26:27Z,2
+1090077478,P1S-01,P1S-01,P1S,0.4,,,2026-07-14T09:54:21Z,3,failed_or_cancelled,1.0,job_036,,,,1,textured_plate,cloud_file,39.55,1295,1,0,PETG,PETG,9,1,6452,307.0,2026-07-14T09:59:28Z,2
+1090087554,P1S-01,P1S-01,P1S,0.4,,,2026-07-14T10:01:41Z,3,failed_or_cancelled,1.0,job_036,,,,1,textured_plate,cloud_file,39.55,1295,1,0,PETG,PETG,10,1,6452,3783.0,2026-07-14T11:04:44Z,2
+1090174087,P2S-01,P2S-01,P2S,0.4,,,2026-07-14T11:01:37Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,39.26,1285,1,0,PETG,PETG,11,1,6290,6164.0,2026-07-14T12:44:21Z,2
+1090240007,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-14T11:42:22Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,11.91,390,1,0,PETG,PETG,11,1,3644,3606.0,2026-07-14T12:42:28Z,2
+1090247893,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-14T11:47:06Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,66.62,2181,1,0,PETG,PETG,11,1,8742,8499.0,2026-07-14T14:08:45Z,2
+1090593210,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-14T14:44:44Z,2,finished,0.0,job_049,,,,1,textured_plate,cloud_file,46.5,1522,1,0,PETG,PETG,14,1,10939,11167.0,2026-07-14T17:50:51Z,2
+1090757528,P2S-01,P2S-01,P2S,0.4,,,2026-07-14T16:00:26Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,42.93,1405,1,0,PETG,PETG,16,1,7116,7147.0,2026-07-14T17:59:33Z,2
+1092442411,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-15T09:35:34Z,2,finished,0.0,job_050,,,,1,textured_plate,cloud_file,48.68,1594,1,0,PETG,PETG,9,2,10956,11091.0,2026-07-15T12:40:25Z,2
+1092460527,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-15T09:49:09Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,82.52,2702,1,0,PETG,PETG,9,2,10662,10502.0,2026-07-15T12:44:11Z,2
+1092694305,P2S-01,P2S-01,P2S,0.4,,,2026-07-15T12:20:27Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,43.81,1434,1,0,PETG,PETG,12,2,7262,7266.0,2026-07-15T14:21:33Z,2
+1092817261,P1S-01,P1S-01,P1S,0.4,,,2026-07-15T13:25:19Z,2,finished,0.0,job_038,,,,1,textured_plate,cloud_file,331.79,10862,1,0,PETG,PETG,13,2,45568,48237.0,2026-07-16T02:49:16Z,2
+1092975581,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-15T14:42:09Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,90.01,2947,1,0,PETG,PETG,14,2,11596,11472.0,2026-07-15T17:53:21Z,2
+1093016452,P2S-01,P2S-01,P2S,0.4,,,2026-07-15T15:01:02Z,3,failed_or_cancelled,1.0,job_036,,,,1,textured_plate,cloud_file,53.5,1752,1,0,PETG,PETG,15,2,8393,2191.0,2026-07-15T15:37:33Z,2
+1093101766,P2S-01,P2S-01,P2S,0.4,,,2026-07-15T15:40:02Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,53.77,1760,1,0,PETG,PETG,15,2,8270,7710.0,2026-07-15T17:48:32Z,2
+1093184043,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-15T16:18:01Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,52.4,1716,1,0,PETG,PETG,16,2,9445,9467.0,2026-07-15T18:55:48Z,2
+1093257501,A1mini-01,A1mini-01,A1 mini,0.4,D007,D007,2026-07-15T16:52:19Z,2,finished,0.0,"0.08mm layer, 4 walls, 25% infill",0.08,4.0,25.0,1,textured_plate,cloud_file,14.82,486,2,1,PETG,PETG,16,2,7039,7328.0,2026-07-15T18:54:27Z,2
+1093303163,A1-01,A1-01,A1,0.4,,,2026-07-15T17:13:30Z,2,finished,0.0,job_051,,,,1,textured_plate,cloud_file,340.06,11132,1,0,PETG,PETG,17,2,44362,44365.0,2026-07-16T05:32:55Z,2
+1093597965,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-15T19:34:30Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,51.43,1684,1,0,PETG,PETG,19,2,9154,9346.0,2026-07-15T22:10:16Z,2
+1093608909,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-15T19:40:22Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,51.74,1694,1,0,PETG,PETG,19,2,9267,9385.0,2026-07-15T22:16:47Z,2
+1093615991,P2S-01,P2S-01,P2S,0.4,,,2026-07-15T19:44:03Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,522.24,17096,1,0,PETG,PETG,19,2,48267,50198.0,2026-07-16T09:40:41Z,2
+1094714718,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-16T08:18:11Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,51.43,1684,1,0,PETG,PETG,8,3,9154,9209.0,2026-07-16T10:51:40Z,2
+1094716111,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-16T08:19:21Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,45.34,1484,1,0,PETG,PETG,8,3,8538,8644.0,2026-07-16T10:43:25Z,2
+1094717314,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-16T08:20:22Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,51.74,1694,1,0,PETG,PETG,8,3,9267,9410.0,2026-07-16T10:57:12Z,2
+1094717885,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-16T08:20:49Z,2,finished,0.0,job_036,,,,1,textured_plate,cloud_file,45.71,1496,1,0,PETG,PETG,8,3,8662,8827.0,2026-07-16T10:47:56Z,2
+1094742511,A1-01,A1-01,A1,0.4,,,2026-07-16T08:40:42Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.68,6373,1,0,PETG,PETG,8,3,28019,27435.0,2026-07-16T16:17:57Z,2
+1094927981,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-16T10:58:03Z,2,finished,0.0,job_053,,,,1,textured_plate,cloud_file,10.64,348,1,0,PETG,PETG,10,3,1778,1845.0,2026-07-16T11:28:48Z,2
+1095019105,P1S-01,P1S-01,P1S,0.4,,,2026-07-16T11:54:21Z,2,finished,0.0,job_051,,,,1,textured_plate,cloud_file,340.06,11132,1,0,PETG,PETG,11,3,32674,33254.0,2026-07-16T21:08:35Z,2
+1095329619,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-16T14:34:57Z,2,finished,0.0,job_054,,,,1,textured_plate,cloud_file,4.57,150,1,0,PETG,PETG,14,3,1886,1872.0,2026-07-16T15:06:09Z,2
+1095388841,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-16T15:02:21Z,2,finished,0.0,job_055,,,,1,textured_plate,cloud_file,32.3,1058,1,0,PETG,PETG,15,3,5043,5094.0,2026-07-16T16:27:15Z,2
+1095688623,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-16T17:21:00Z,2,finished,0.0,job_056,,,,1,textured_plate,cloud_file,5.26,172,1,0,PETG,PETG,17,3,1674,1741.0,2026-07-16T17:50:01Z,2
+1095691312,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-16T17:22:15Z,2,finished,0.0,job_057,,,,1,textured_plate,cloud_file,42.24,1383,1,0,PETG,PETG,17,3,6487,6528.0,2026-07-16T19:11:03Z,2
+1095760058,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-16T17:54:45Z,2,finished,0.0,job_058,,,,1,textured_plate,cloud_file,43.04,1409,1,0,PETG,PETG,17,3,6905,6803.0,2026-07-16T19:48:08Z,2
+1097862040,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-17T15:40:51Z,3,failed_or_cancelled,1.0,job_049,,,,1,textured_plate,cloud_file,56.35,1845,1,0,PETG,PETG,15,4,9456,639.0,2026-07-17T15:51:30Z,2
+1097902983,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-17T16:00:04Z,2,finished,0.0,job_059,,,,1,textured_plate,cloud_file,56.35,1845,1,0,PETG,PETG,16,4,9456,9970.0,2026-07-17T18:46:14Z,2
+1098326427,P1S-01,P1S-01,P1S,0.4,,,2026-07-17T19:26:14Z,2,finished,0.0,job_051,,,,1,textured_plate,cloud_file,340.06,11132,1,0,PETG,PETG,19,4,32674,33196.0,2026-07-18T04:39:30Z,2
+1099884071,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-18T13:14:40Z,2,finished,0.0,job_060,,,,1,textured_plate,cloud_file,12.6,413,1,0,PETG,PETG,13,5,2740,2563.0,2026-07-18T13:57:23Z,2
+1100457815,P1S-01,P1S-01,P1S,0.4,,,2026-07-18T17:45:07Z,3,failed_or_cancelled,1.0,job_051,,,,1,textured_plate,cloud_file,340.06,11132,1,0,PETG,PETG,17,5,32674,139438.0,2026-07-20T08:29:05Z,2
+1100460751,A1-01,A1-01,A1,0.4,,,2026-07-18T17:46:30Z,3,failed_or_cancelled,1.0,job_052,,,,1,textured_plate,cloud_file,194.68,6373,1,0,PETG,PETG,17,5,28019,136014.0,2026-07-20T07:33:24Z,2
+1104127535,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-20T07:18:38Z,2,finished,0.0,job_060,,,,1,textured_plate,cloud_file,13.01,426,1,0,PETG,PETG,7,0,2875,2803.0,2026-07-20T08:05:21Z,2
+1104148423,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-20T07:36:10Z,2,finished,0.0,job_061,,,,1,textured_plate,cloud_file,6.59,216,1,0,PETG,PETG,7,0,1267,1376.0,2026-07-20T07:59:06Z,2
+1104215079,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-20T08:30:58Z,2,finished,0.0,job_062,,,,1,textured_plate,cloud_file,185.22,6063,1,0,PETG,PETG,8,0,25898,25967.0,2026-07-20T15:43:45Z,2
+1104289438,A1mini-01,A1mini-01,A1 mini,0.4,D008,D008,2026-07-20T09:29:27Z,2,finished,0.0,job_063,,,,1,textured_plate,cloud_file,18.74,614,1,0,PETG,PETG,9,0,6381,6786.0,2026-07-20T11:22:33Z,2
+1104332092,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-20T10:01:15Z,2,finished,0.0,job_064,,,,1,textured_plate,cloud_file,35.41,1159,1,0,PETG,PETG,10,0,5517,5486.0,2026-07-20T11:32:41Z,2
+1104503254,A1mini-01,A1mini-01,A1 mini,0.4,D008,D008,2026-07-20T11:54:16Z,3,failed_or_cancelled,1.0,job_065,,,,1,textured_plate,cloud_file,15.0,491,1,0,PETG,PETG,11,0,5166,1067.0,2026-07-20T12:12:03Z,2
+1104539700,A1mini-01,A1mini-01,A1 mini,0.4,D008,D008,2026-07-20T12:15:20Z,2,finished,0.0,job_065,,,,1,textured_plate,cloud_file,15.0,491,1,0,PETG,PETG,12,0,5163,5354.0,2026-07-20T13:44:34Z,2
+1104814905,A1mini-01,A1mini-01,A1 mini,0.4,D008,D008,2026-07-20T14:34:42Z,2,finished,0.0,job_065,,,,1,textured_plate,cloud_file,20.0,655,1,0,PETG,PETG,14,0,6022,5947.0,2026-07-20T16:13:49Z,2
+1105165904,P2S-01,P2S-01,P2S,0.4,,,2026-07-20T18:17:59Z,3,failed_or_cancelled,1.0,job_066,,,,3,textured_plate,cloud_file,242.47,7938,1,0,PETG,PETG,18,0,23871,3.0,2026-07-20T18:18:02Z,2
+1105174946,P2S-01,P2S-01,P2S,0.4,,,2026-07-20T18:21:43Z,3,failed_or_cancelled,1.0,job_066,,,,3,textured_plate,cloud_file,242.47,7938,1,0,PETG,PETG,18,0,23871,3.0,2026-07-20T18:21:46Z,2
+1105324808,P2S-01,P2S-01,P2S,0.4,,,2026-07-20T18:57:34Z,2,finished,0.0,job_066,,,,3,textured_plate,cloud_file,242.47,7938,1,0,PETG,PETG,18,0,23871,24467.0,2026-07-21T01:45:21Z,2
+1105348065,P1S-01,P1S-01,P1S,0.4,,,2026-07-20T19:05:47Z,2,finished,0.0,job_051,,,,3,textured_plate,cloud_file,174.43,5710,1,0,PETG,PETG,19,0,21514,22356.0,2026-07-21T01:18:23Z,2
+1105391840,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-20T19:23:34Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,2.37,78,1,0,PETG,PETG,19,0,789,871.0,2026-07-20T19:38:05Z,2
+1106516744,P1S-01,P1S-01,P1S,0.4,,,2026-07-21T07:30:48Z,2,finished,0.0,job_051,,,,3,textured_plate,cloud_file,174.43,5710,1,0,PETG,PETG,7,1,21514,22379.0,2026-07-21T13:43:47Z,2
+1106517722,P2S-01,P2S-01,P2S,0.4,,,2026-07-21T07:31:36Z,2,finished,0.0,job_051,,,,1,textured_plate,cloud_file,339.96,11129,1,0,PETG,PETG,7,1,32812,33595.0,2026-07-21T16:51:31Z,2
+1106518904,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-21T07:32:32Z,2,finished,0.0,job_062,,,,1,textured_plate,cloud_file,185.22,6063,1,0,PETG,PETG,7,1,25898,25960.0,2026-07-21T14:45:12Z,2
+1106611819,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-21T08:45:43Z,2,finished,0.0,job_067,,,,1,textured_plate,cloud_file,29.23,957,1,0,PETG,PETG,8,1,5510,5604.0,2026-07-21T10:19:07Z,2
+1106783204,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-21T10:48:24Z,2,finished,0.0,job_068,,,,1,textured_plate,cloud_file,15.53,508,1,0,PETG,PETG,10,1,3512,3499.0,2026-07-21T11:46:43Z,2
+1106874977,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-21T11:44:23Z,2,finished,0.0,job_069,,,,1,textured_plate,cloud_file,6.81,223,1,0,PETG,PETG,11,1,1321,1363.0,2026-07-21T12:07:06Z,2
+1106999841,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-21T12:51:52Z,2,finished,0.0,job_070,,,,1,textured_plate,cloud_file,8.82,289,1,0,PETG,PETG,12,1,2298,2238.0,2026-07-21T13:29:10Z,2
+1107011322,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-21T12:57:51Z,2,finished,0.0,job_071,,,,1,textured_plate,cloud_file,7.64,250,1,0,PETG,PETG,12,1,2104,2054.0,2026-07-21T13:32:05Z,2
+1107104798,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-21T13:44:21Z,2,finished,0.0,job_072,,,,1,textured_plate,cloud_file,19.5,638,1,0,PETG,PETG,13,1,3239,3128.0,2026-07-21T14:36:29Z,2
+1107547713,P1S-01,P1S-01,P1S,0.4,,,2026-07-21T17:04:25Z,3,failed_or_cancelled,1.0,job_051,,,,1,textured_plate,cloud_file,340.06,11132,1,0,PETG,PETG,17,1,32683,4792.0,2026-07-21T18:24:17Z,2
+1107550826,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-21T17:05:48Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,17,1,27493,27381.0,2026-07-22T00:42:09Z,2
+1107745680,P2S-01,P2S-01,P2S,0.4,,,2026-07-21T18:34:04Z,2,finished,0.0,job_051,,,,1,textured_plate,cloud_file,350.76,11483,1,0,PETG,PETG,18,1,38058,40298.0,2026-07-22T05:45:42Z,2
+1109098132,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-22T09:09:55Z,2,finished,0.0,job_062,,,,1,textured_plate,cloud_file,185.22,6063,1,0,PETG,PETG,9,2,25898,26059.0,2026-07-22T16:24:14Z,2
+1109129475,P2S-01,P2S-01,P2S,0.4,,,2026-07-22T09:33:04Z,2,finished,0.0,job_073,,,,1,textured_plate,cloud_file,348.66,11414,1,0,PETG,PETG,9,2,37509,39713.0,2026-07-22T20:34:57Z,2
+1109198415,P1S-01,P1S-01,P1S,0.4,,,2026-07-22T10:21:31Z,2,finished,0.0,job_066,,,,1,textured_plate,cloud_file,240.71,7880,1,0,PETG,PETG,10,2,23552,24062.0,2026-07-22T17:02:33Z,2
+1109275577,A1-01,A1-01,A1,0.4,,,2026-07-22T11:11:32Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,522.36,17100,1,0,PETG,PETG,11,2,66958,66797.0,2026-07-23T05:44:49Z,2
+1109287347,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-22T11:18:39Z,2,finished,0.0,job_073,,,,1,textured_plate,cloud_file,0.94,31,1,0,PETG,PETG,11,2,982,1013.0,2026-07-22T11:35:32Z,2
+1109317533,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-22T11:36:27Z,2,finished,0.0,job_073,,,,1,textured_plate,cloud_file,21.77,713,1,0,PETG,PETG,11,2,4253,4468.0,2026-07-22T12:50:55Z,2
+1109540981,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-22T13:33:08Z,2,finished,0.0,job_074,,,,1,textured_plate,cloud_file,23.57,772,1,0,PETG,PETG,13,2,4685,4856.0,2026-07-22T14:54:04Z,2
+1109652665,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-22T14:25:42Z,2,finished,0.0,job_075,,,,1,textured_plate,cloud_file,10.36,339,1,0,PETG,PETG,14,2,2995,2824.0,2026-07-22T15:12:46Z,2
+1109655049,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-22T14:26:48Z,2,finished,0.0,job_075,,,,1,textured_plate,cloud_file,6.74,221,1,0,PETG,PETG,14,2,4203,3899.0,2026-07-22T15:31:47Z,2
+1109866307,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-22T16:01:28Z,2,finished,0.0,job_076,,,,1,textured_plate,cloud_file,10.1,331,1,0,PETG,PETG,16,2,2652,2453.0,2026-07-22T16:42:21Z,2
+1110030148,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-22T17:15:33Z,3,failed_or_cancelled,1.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,17,2,27493,0.0,2026-07-22T17:15:33Z,2
+1110036459,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-22T17:18:24Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,17,2,27493,27414.0,2026-07-23T00:55:18Z,2
+1110048958,P1S-01,P1S-01,P1S,0.4,,,2026-07-22T17:24:06Z,3,failed_or_cancelled,1.0,job_052,,,,2,textured_plate,cloud_file,522.34,17099,1,0,PETG,PETG,17,2,48090,1475.0,2026-07-22T17:48:41Z,2
+1110078935,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-22T17:37:50Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,17,2,27493,27347.0,2026-07-23T01:13:37Z,2
+1110092931,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-22T17:44:16Z,3,failed_or_cancelled,1.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,17,2,27493,1800.0,2026-07-22T18:14:16Z,2
+1110130828,P1S-01,P1S-01,P1S,0.4,,,2026-07-22T18:01:35Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,536.6,17566,1,0,PETG,PETG,18,2,50035,50849.0,2026-07-23T08:09:04Z,2
+1110227962,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-22T18:46:09Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,275.45,9017,1,0,PETG,PETG,18,2,35988,36037.0,2026-07-23T04:46:46Z,2
+1110239954,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-22T18:51:54Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,275.45,9017,1,0,PETG,PETG,18,2,35988,35992.0,2026-07-23T04:51:46Z,2
+1111491850,P1S-01,P1S-01,P1S,0.4,,,2026-07-23T08:27:52Z,2,finished,0.0,job_073,,,,1,textured_plate,cloud_file,96.99,3175,1,0,PETG,PETG,8,3,10070,10341.0,2026-07-23T11:20:13Z,2
+1111492462,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-23T08:28:20Z,2,finished,0.0,job_073,,,,1,textured_plate,cloud_file,97.01,3176,1,0,PETG,PETG,8,3,13101,13423.0,2026-07-23T12:12:03Z,2
+1111658105,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-23T10:28:35Z,2,finished,0.0,job_051,,,,2,textured_plate,cloud_file,34.97,1145,1,0,PETG,PETG,10,3,5738,5909.0,2026-07-23T12:07:04Z,2
+1111658661,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-23T10:28:58Z,2,finished,0.0,job_051,,,,2,textured_plate,cloud_file,34.97,1145,1,0,PETG,PETG,10,3,5738,5890.0,2026-07-23T12:07:08Z,2
+1111665407,P2S-01,P2S-01,P2S,0.4,D009,D009,2026-07-23T10:33:27Z,2,finished,0.0,job_077,,,,1,textured_plate,cloud_file,49.91,1633,2,1,PETG,PETG,10,3,6717,6738.0,2026-07-23T12:25:45Z,2
+1111721395,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-23T11:09:11Z,2,finished,0.0,job_051,,,,2,textured_plate,cloud_file,34.97,1145,1,0,PETG,PETG,11,3,5738,5886.0,2026-07-23T12:47:17Z,2
+1111861989,P1S-01,P1S-01,P1S,0.4,,,2026-07-23T12:28:46Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,12,3,2805,2772.0,2026-07-23T13:14:58Z,2
+1111983505,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-23T13:29:56Z,2,finished,0.0,job_074,,,,1,textured_plate,cloud_file,1.81,59,1,0,PETG,PETG,13,3,1032,1076.0,2026-07-23T13:47:52Z,2
+1112019489,P2S-01,P2S-01,P2S,0.4,D009,D009,2026-07-23T13:47:01Z,2,finished,0.0,job_077,,,,1,textured_plate,cloud_file,44.28,1449,2,1,PETG,PETG,13,3,6159,6298.0,2026-07-23T15:31:59Z,2
+1112037689,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-23T13:55:36Z,2,finished,0.0,job_074,,,,1,textured_plate,cloud_file,1.81,59,1,0,PETG,PETG,13,3,1032,1015.0,2026-07-23T14:12:31Z,2
+1112203950,A1-01,A1-01,A1,0.4,,,2026-07-23T15:11:20Z,3,failed_or_cancelled,1.0,job_078,,,,1,textured_plate,cloud_file,5.49,180,1,0,PETG,PETG,15,3,1293,1252.0,2026-07-23T15:32:12Z,2
+1112277782,A1-01,A1-01,A1,0.4,,,2026-07-23T15:44:00Z,3,failed_or_cancelled,1.0,job_078,,,,1,textured_plate,cloud_file,5.16,169,1,0,PETG,PETG,15,3,1196,600.0,2026-07-23T15:54:00Z,2
+1112315050,P2S-01,P2S-01,P2S,0.4,,,2026-07-23T16:00:29Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.51,900,1,0,PETG,PETG,16,3,2849,2941.0,2026-07-23T16:49:30Z,2
+1112318810,P1S-01,P1S-01,P1S,0.4,,,2026-07-23T16:02:08Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,27.6,903,1,0,PETG,PETG,16,3,2805,2805.0,2026-07-23T16:48:53Z,2
+1112324972,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-23T16:04:54Z,2,finished,0.0,job_074,,,,1,textured_plate,cloud_file,1.81,59,1,0,PETG,PETG,16,3,1032,947.0,2026-07-23T16:20:41Z,2
+1112363729,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-23T16:22:19Z,2,finished,0.0,job_052,,,,4,textured_plate,cloud_file,2.23,73,1,0,PETG,PETG,16,3,1523,1512.0,2026-07-23T16:47:31Z,2
+1112496503,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-23T17:22:02Z,3,failed_or_cancelled,1.0,job_074,,,,1,textured_plate,cloud_file,20.04,656,1,0,PETG,PETG,17,3,7446,6972.0,2026-07-23T19:18:14Z,2
+1112500268,A1-01,A1-01,A1,0.4,,,2026-07-23T17:23:47Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,5.17,169,1,0,PETG,PETG,17,3,1200,1218.0,2026-07-23T17:44:05Z,2
+1112689306,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-23T18:51:32Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,8.14,266,1,0,PETG,PETG,18,3,1624,1535.0,2026-07-23T19:17:07Z,2
+1113835341,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-24T07:08:14Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,13.83,453,1,0,PETG,PETG,7,4,2742,2687.0,2026-07-24T07:53:01Z,2
+1113838338,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-24T07:10:33Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,19.83,649,1,0,PETG,PETG,7,4,3319,3283.0,2026-07-24T08:05:16Z,2
+1114036990,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-24T09:41:54Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,4.51,148,1,0,PETG,PETG,9,4,1167,1149.0,2026-07-24T10:01:03Z,2
+1114040659,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-24T09:44:33Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,8.96,293,1,0,PETG,PETG,9,4,1939,2019.0,2026-07-24T10:18:12Z,2
+1114089668,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-24T10:18:56Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,4.61,151,1,0,PETG,PETG,10,4,1185,1099.0,2026-07-24T10:37:15Z,2
+1114125901,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-24T10:43:24Z,2,finished,0.0,job_079,,,,1,textured_plate,cloud_file,22.98,752,1,0,PETG,PETG,10,4,3882,3878.0,2026-07-24T11:48:02Z,2
+1114160870,P1S-01,P1S-01,P1S,0.4,,,2026-07-24T11:16:15Z,3,failed_or_cancelled,1.0,job_080,,,,1,textured_plate,cloud_file,255.03,8349,1,0,PETG,PETG,11,4,22127,0.0,2026-07-24T11:16:15Z,2
+1114256524,A1-01,A1-01,A1,0.4,,,2026-07-24T12:03:43Z,3,failed_or_cancelled,1.0,job_080,,,,1,textured_plate,cloud_file,255.04,8349,1,0,PETG,PETG,12,4,30644,0.0,2026-07-24T12:03:43Z,2
+1114292754,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-24T12:22:05Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,6.59,216,1,0,PETG,PETG,12,4,1644,1577.0,2026-07-24T12:48:22Z,2
+1114302830,P2S-01,P2S-01,P2S,0.4,,,2026-07-24T12:27:22Z,3,failed_or_cancelled,1.0,job_080,,,,1,textured_plate,cloud_file,258.35,8458,1,0,PETG,PETG,12,4,22572,1648.0,2026-07-24T12:54:50Z,2
+1114377136,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-24T13:05:04Z,3,failed_or_cancelled,1.0,job_019,,,,1,textured_plate,cloud_file,6.59,216,1,0,PETG,PETG,13,4,1650,1382.0,2026-07-24T13:28:06Z,2
+1114430124,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-24T13:30:53Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,10.29,337,1,0,PETG,PETG,13,4,2106,2052.0,2026-07-24T14:05:05Z,2
+1114542321,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-24T14:23:42Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,6.43,211,1,0,PETG,PETG,14,4,1647,1527.0,2026-07-24T14:49:09Z,2
+1114601728,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-24T14:50:51Z,2,finished,0.0,job_081,,,,1,textured_plate,cloud_file,248.85,8277,1,0,PETG,PETG,14,4,31570,32468.0,2026-07-24T23:51:59Z,2
+1114637131,A1-01,A1-01,A1,0.4,,,2026-07-24T15:07:04Z,2,finished,0.0,job_080,,,,1,textured_plate,cloud_file,258.46,8461,1,0,PETG,PETG,15,4,31145,31122.0,2026-07-24T23:45:46Z,2
+1114659580,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-24T15:17:14Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,7.65,250,1,0,PETG,PETG,15,4,1669,1711.0,2026-07-24T15:45:45Z,2
+1114673772,P2S-01,P2S-01,P2S,0.4,,,2026-07-24T15:23:43Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,534.35,17493,1,0,PETG,PETG,15,4,49869,211367.0,2026-07-27T02:06:30Z,2
+1114765281,P1S-01,P1S-01,P1S,0.4,,,2026-07-24T16:05:13Z,2,finished,0.0,job_082,,,,1,textured_plate,cloud_file,98.58,3227,1,0,PETG,PETG,16,4,11500,11245.0,2026-07-24T19:12:38Z,2
+1121223580,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-27T09:38:13Z,2,finished,0.0,job_083,,,,1,textured_plate,cloud_file,6.02,197,1,0,PETG,PETG,9,0,3745,3515.0,2026-07-27T10:36:48Z,2
+1121229242,P1S-01,P1S-01,P1S,0.4,,,2026-07-27T09:42:20Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,9,0,20379,20913.0,2026-07-27T15:30:53Z,2
+1121262176,A1-01,A1-01,A1,0.4,,,2026-07-27T10:05:23Z,3,failed_or_cancelled,1.0,job_052,,,,2,textured_plate,cloud_file,534.48,17497,1,0,PETG,PETG,10,0,68912,35327.0,2026-07-27T19:54:10Z,2
+1121366917,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-27T11:14:19Z,2,finished,0.0,job_084,,,,1,textured_plate,cloud_file,7.61,249,1,0,PETG,PETG,11,0,1608,1634.0,2026-07-27T11:41:33Z,2
+1121449409,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-27T12:02:20Z,2,finished,0.0,job_085,,,,1,textured_plate,cloud_file,65.52,2145,1,0,PETG,PETG,12,0,15844,16422.0,2026-07-27T16:36:02Z,2
+1121454123,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-27T12:04:58Z,2,finished,0.0,job_086,,,,1,textured_plate,cloud_file,69.75,2283,1,0,PETG,PETG,12,0,16198,16472.0,2026-07-27T16:39:30Z,2
+1121563523,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-27T13:02:27Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,13,0,27493,27393.0,2026-07-27T20:39:00Z,2
+1121564148,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-27T13:02:46Z,3,failed_or_cancelled,1.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,13,0,27493,24861.0,2026-07-27T19:57:07Z,2
+1121748538,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-27T14:30:31Z,3,failed_or_cancelled,1.0,job_087,,,,1,textured_plate,cloud_file,7.4,242,1,0,PETG,PETG,14,0,1607,200.0,2026-07-27T14:33:51Z,2
+1121782830,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-27T14:45:48Z,2,finished,0.0,job_087,,,,1,textured_plate,cloud_file,7.73,252,1,0,PETG,PETG,14,0,1889,1794.0,2026-07-27T15:15:42Z,2
+1121902216,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-27T15:38:01Z,2,finished,0.0,job_088,,,,1,textured_plate,cloud_file,13.27,434,1,0,PETG,PETG,15,0,2623,2526.0,2026-07-27T16:20:07Z,2
+1122495948,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-27T20:03:04Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,20,0,27493,27375.0,2026-07-28T03:39:19Z,2
+1122498363,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-27T20:04:15Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,20,0,27493,27342.0,2026-07-28T03:39:57Z,2
+1122500103,A1-01,A1-01,A1,0.4,,,2026-07-27T20:05:06Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,522.36,17100,1,0,PETG,PETG,20,0,66972,67852.0,2026-07-28T14:55:58Z,2
+1122501317,P1S-01,P1S-01,P1S,0.4,,,2026-07-27T20:05:41Z,3,failed_or_cancelled,1.0,job_052,,,,2,textured_plate,cloud_file,522.34,17099,1,0,PETG,PETG,20,0,48090,41692.0,2026-07-28T07:40:33Z,2
+1122502663,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-27T20:06:21Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,194.7,6374,1,0,PETG,PETG,20,0,27493,27355.0,2026-07-28T03:42:16Z,2
+1123575010,P2S-01,P2S-01,P2S,0.4,,,2026-07-28T07:47:37Z,2,finished,0.0,job_089,,,,1,textured_plate,cloud_file,196.16,6422,1,0,PETG,PETG,7,1,19666,14216.0,2026-07-28T11:44:33Z,2
+1123575784,P1S-01,P1S-01,P1S,0.4,,,2026-07-28T07:48:12Z,2,finished,0.0,job_089,,,,2,textured_plate,cloud_file,98.88,3236,1,0,PETG,PETG,7,1,10129,10363.0,2026-07-28T10:40:55Z,2
+1123598437,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-28T08:05:49Z,2,finished,0.0,job_089,,,,3,textured_plate,cloud_file,12.72,417,1,0,PETG,PETG,8,1,2043,2133.0,2026-07-28T08:41:22Z,2
+1123913356,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-28T11:42:51Z,2,finished,0.0,job_087,,,,1,textured_plate,cloud_file,5.39,176,1,0,PETG,PETG,11,1,1285,1312.0,2026-07-28T12:04:43Z,2
+1123954383,P2S-01,P2S-01,P2S,0.4,,,2026-07-28T12:05:46Z,2,finished,0.0,job_089,,,,1,textured_plate,cloud_file,4.91,161,1,0,PETG,PETG,12,1,1358,1417.0,2026-07-28T12:29:23Z,2
+1124007261,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-28T12:33:53Z,2,finished,0.0,job_088,,,,1,textured_plate,cloud_file,10.31,338,1,0,PETG,PETG,12,1,2089,2078.0,2026-07-28T13:08:31Z,2
+1124098712,P2S-01,P2S-01,P2S,0.4,,,2026-07-28T13:19:57Z,3,failed_or_cancelled,1.0,job_089,,,,1,textured_plate,cloud_file,4.92,161,1,0,PETG,PETG,13,1,1359,537.0,2026-07-28T13:28:54Z,2
+1124117656,P2S-01,P2S-01,P2S,0.4,,,2026-07-28T13:29:11Z,2,finished,0.0,job_089,,,,1,textured_plate,cloud_file,4.91,161,1,0,PETG,PETG,13,1,1439,1472.0,2026-07-28T13:53:43Z,2
+1124145571,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-28T13:42:41Z,2,finished,0.0,job_090,,,,1,textured_plate,cloud_file,6.69,219,1,0,PETG,PETG,13,1,1882,1820.0,2026-07-28T14:13:01Z,2
+1124175116,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-28T13:56:49Z,2,finished,0.0,job_091,,,,3,textured_plate,cloud_file,74.69,2445,1,0,PETG,PETG,13,1,11340,11430.0,2026-07-28T17:07:19Z,2
+1124241492,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-28T14:27:24Z,2,finished,0.0,job_088,,,,1,textured_plate,cloud_file,12.4,405,1,0,PETG,PETG,14,1,2424,2295.0,2026-07-28T15:05:39Z,2
+1124427169,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-28T15:49:38Z,3,failed_or_cancelled,1.0,job_088,,,,1,textured_plate,cloud_file,7.48,245,1,0,PETG,PETG,15,1,2485,2147.0,2026-07-28T16:25:25Z,2
+1124536159,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-28T16:37:54Z,2,finished,0.0,job_088,,,,1,textured_plate,cloud_file,13.56,444,1,0,PETG,PETG,16,1,2925,2736.0,2026-07-28T17:23:30Z,2
+1126167426,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-29T09:11:22Z,2,finished,0.0,job_092,,,,2,textured_plate,cloud_file,80.26,2627,1,0,PETG,PETG,9,2,13782,13956.0,2026-07-29T13:03:58Z,2
+1126168821,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-07-29T09:12:21Z,2,finished,0.0,job_092,,,,1,textured_plate,cloud_file,94.45,3092,1,0,PETG,PETG,9,2,16023,16283.0,2026-07-29T13:43:44Z,2
+1126325521,P1S-01,P1S-01,P1S,0.4,,,2026-07-29T10:59:30Z,2,finished,0.0,job_089,,,,1,textured_plate,cloud_file,7.67,250,1,0,PETG,PETG,10,2,2076,2215.0,2026-07-29T11:36:25Z,2
+1126338552,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-07-29T11:07:39Z,2,finished,0.0,job_066,,,,4,textured_plate,cloud_file,62.72,2053,1,0,PETG,PETG,11,2,7787,12455.0,2026-07-29T14:35:14Z,2
+1126340877,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-07-29T11:09:02Z,2,finished,0.0,job_066,,,,4,textured_plate,cloud_file,62.72,2053,1,0,PETG,PETG,11,2,7787,7894.0,2026-07-29T13:20:36Z,2
+1126341365,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-07-29T11:09:20Z,2,finished,0.0,job_066,,,,4,textured_plate,cloud_file,62.72,2053,1,0,PETG,PETG,11,2,7787,7882.0,2026-07-29T13:20:42Z,2
+1126345186,A1-01,A1-01,A1,0.4,,,2026-07-29T11:11:43Z,2,finished,0.0,job_066,,,,4,textured_plate,cloud_file,62.7,2053,1,0,PETG,PETG,11,2,7835,7885.0,2026-07-29T13:23:08Z,2
+1126346075,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-29T11:12:15Z,2,finished,0.0,job_066,,,,4,textured_plate,cloud_file,62.72,2053,1,0,PETG,PETG,11,2,7787,8879.0,2026-07-29T13:40:14Z,2
+1126444770,P1S-01,P1S-01,P1S,0.4,,,2026-07-29T12:09:04Z,2,finished,0.0,job_093,,,,1,textured_plate,cloud_file,4.3,141,1,0,PETG,PETG,12,2,1571,1640.0,2026-07-29T12:36:24Z,2
+1126527534,P1S-01,P1S-01,P1S,0.4,,,2026-07-29T12:52:23Z,2,finished,0.0,job_093,,,,1,textured_plate,cloud_file,3.31,108,1,0,PETG,PETG,12,2,1188,1267.0,2026-07-29T13:13:30Z,2
+1127187578,P2S-01,P2S-01,P2S,0.4,,,2026-07-29T17:56:06Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,98.54,3226,1,0,PETG,PETG,17,2,11558,11998.0,2026-07-29T21:16:04Z,2
+1128440357,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-07-30T06:47:51Z,2,finished,0.0,job_094,,,,1,textured_plate,cloud_file,62.54,2047,1,0,PETG,PETG,6,3,9448,9349.0,2026-07-30T09:23:40Z,2
+1131409558,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-07-31T12:43:23Z,2,finished,0.0,job_095,,,,1,textured_plate,cloud_file,11.4,373,1,0,PETG,PETG,12,4,2697,2727.0,2026-07-31T13:28:50Z,2
+1133706716,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-01T12:10:24Z,3,failed_or_cancelled,1.0,job_096,,,,1,textured_plate,cloud_file,15.37,503,1,0,PETG,PETG,12,5,3083,2700.0,2026-08-01T12:55:24Z,2
+1133722595,A1-01,A1-01,A1,0.4,,,2026-08-01T12:19:23Z,3,failed_or_cancelled,1.0,job_097,,,,1,textured_plate,cloud_file,60.03,1964,1,0,PETG,PETG,12,5,9799,320.0,2026-08-01T12:24:43Z,2
+1133736001,A1-01,A1-01,A1,0.4,,,2026-08-01T12:26:53Z,2,finished,0.0,job_097,,,,1,textured_plate,cloud_file,60.03,1964,1,0,PETG,PETG,12,5,9799,9982.0,2026-08-01T15:13:15Z,2
+1133738588,P1S-01,P1S-01,P1S,0.4,,,2026-08-01T12:28:17Z,2,finished,0.0,job_097,,,,1,textured_plate,cloud_file,60.02,1964,1,0,PETG,PETG,12,5,8013,8292.0,2026-08-01T14:46:29Z,2
+1137016292,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-08-02T19:13:40Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,111.08,3636,1,0,PETG,PETG,19,6,14727,14905.0,2026-08-02T23:22:05Z,2
+1138151453,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-03T07:19:15Z,3,failed_or_cancelled,1.0,job_098,,,,1,textured_plate,cloud_file,6.09,204,1,0,PLA,PLA,7,0,2364,254.0,2026-08-03T07:23:29Z,2
+1138159997,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-03T07:26:18Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.09,204,1,0,PLA,PLA,7,0,2368,3180.0,2026-08-03T08:19:18Z,2
+1138202696,P1S-01,P1S-01,P1S,0.4,,,2026-08-03T08:00:46Z,2,finished,0.0,job_097,,,,1,textured_plate,cloud_file,60.02,1964,1,0,PETG,PETG,8,0,8013,8306.0,2026-08-03T10:19:12Z,2
+1138219325,P2S-01,P2S-01,P2S,0.4,,,2026-08-03T08:14:03Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,522.24,17096,1,0,PETG,PETG,8,0,48054,49792.0,2026-08-03T22:03:55Z,2
+1138352959,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-03T09:55:01Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.18,204,1,0,PLA,PLA,9,0,2321,2331.0,2026-08-03T10:33:52Z,2
+1138371307,A1-01,A1-01,A1,0.4,,,2026-08-03T10:07:45Z,3,failed_or_cancelled,1.0,job_097,,,,1,textured_plate,cloud_file,60.03,1964,1,0,PETG,PETG,10,0,9800,15.0,2026-08-03T10:08:00Z,2
+1139194189,P1S-01,P1S-01,P1S,0.4,,,2026-08-03T17:01:59Z,3,failed_or_cancelled,1.0,job_097,,,,1,textured_plate,cloud_file,60.02,1964,1,0,PETG,PETG,17,0,8011,171587.0,2026-08-05T16:41:46Z,2
+1141343849,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-04T14:27:17Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.12,202,1,0,PLA,PLA,14,1,2314,2332.0,2026-08-04T15:06:09Z,2
+1141368315,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-04T14:38:22Z,2,finished,0.0,job_099,,,,1,textured_plate,cloud_file,11.8,386,1,0,PETG,PETG,14,1,2249,2316.0,2026-08-04T15:16:58Z,2
+1143466868,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-05T11:19:01Z,2,finished,0.0,job_099,,,,1,textured_plate,cloud_file,15.15,496,1,0,PETG,PETG,11,2,2748,2824.0,2026-08-05T12:06:05Z,2
+1143609314,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-05T12:36:14Z,2,finished,0.0,job_099,,,,1,textured_plate,cloud_file,15.07,493,1,0,PETG,PETG,12,2,2749,2800.0,2026-08-05T13:22:54Z,2
+1143619694,P2S-01,P2S-01,P2S,0.4,,,2026-08-05T12:41:32Z,2,finished,0.0,job_100,,,,1,textured_plate,cloud_file,46.82,1557,1,0,PETG,PETG,12,2,6166,6384.0,2026-08-05T14:27:56Z,2
+1143807060,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-05T14:11:19Z,3,failed_or_cancelled,1.0,job_099,,,,1,textured_plate,cloud_file,13.48,441,1,0,PETG,PETG,14,2,2539,278.0,2026-08-05T14:15:57Z,2
+1143820425,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-05T14:17:23Z,2,finished,0.0,job_099,,,,1,textured_plate,cloud_file,15.16,496,1,0,PETG,PETG,14,2,2759,2677.0,2026-08-05T15:02:00Z,2
+1144045024,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-05T15:57:08Z,2,finished,0.0,job_099,,,,1,textured_plate,cloud_file,15.2,498,1,0,PETG,PETG,15,2,2771,2855.0,2026-08-05T16:44:43Z,2
+1144284861,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-05T17:44:29Z,2,finished,0.0,job_099,,,,1,textured_plate,cloud_file,15.26,500,1,0,PETG,PETG,17,2,2790,2861.0,2026-08-05T18:32:10Z,2
+1144733488,P2S-01,P2S-01,P2S,0.4,,,2026-08-05T21:18:43Z,2,finished,0.0,job_100,,,,1,textured_plate,cloud_file,196.15,6523,1,0,PETG,PETG,21,2,22601,23300.0,2026-08-06T03:47:03Z,2
+1145662379,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-06T07:43:48Z,2,finished,0.0,job_099,,,,1,textured_plate,cloud_file,15.28,500,1,0,PETG,PETG,7,3,2813,2964.0,2026-08-06T08:33:12Z,2
+1145672269,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-06T07:51:25Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,15.1,494,1,0,PETG,PETG,7,3,2735,2804.0,2026-08-06T08:38:09Z,2
+1146125847,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-06T12:41:16Z,3,failed_or_cancelled,1.0,job_078,,,,1,textured_plate,cloud_file,17.0,557,1,0,PETG,PETG,12,3,2891,0.0,2026-08-06T12:41:16Z,2
+1146129381,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-06T12:43:05Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,17.0,557,1,0,PETG,PETG,12,3,2891,2899.0,2026-08-06T13:31:24Z,2
+1146216975,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-06T13:25:45Z,3,failed_or_cancelled,1.0,job_044,,,,1,textured_plate,cloud_file,19.93,652,1,0,PETG,PETG,13,3,4104,0.0,2026-08-06T13:25:45Z,2
+1146409044,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-06T14:53:08Z,3,failed_or_cancelled,1.0,job_044,,,,1,textured_plate,cloud_file,19.93,652,1,0,PETG,PETG,14,3,4104,0.0,2026-08-06T14:53:08Z,2
+1146418310,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-06T14:57:15Z,3,failed_or_cancelled,1.0,job_044,,,,1,textured_plate,cloud_file,19.93,652,1,0,PETG,PETG,14,3,4104,0.0,2026-08-06T14:57:15Z,2
+1146421933,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-06T14:58:52Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,19.93,652,1,0,PETG,PETG,14,3,4104,4221.0,2026-08-06T16:09:13Z,2
+1146574941,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-06T16:06:10Z,2,finished,0.0,job_101,,,,1,textured_plate,cloud_file,10.72,351,1,0,PETG,PETG,16,3,1832,1920.0,2026-08-06T16:38:10Z,2
+1146587221,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-06T16:11:39Z,2,finished,0.0,job_102,,,,1,textured_plate,cloud_file,6.94,227,1,0,PETG,PETG,16,3,1323,1293.0,2026-08-06T16:33:12Z,2
+1148693057,A1-01,A1-01,A1,0.4,,,2026-08-07T13:07:36Z,3,failed_or_cancelled,1.0,job_103,,,,1,textured_plate,cloud_file,32.39,1060,1,0,PETG,PETG,13,4,5217,489.0,2026-08-07T13:15:45Z,2
+1148711276,A1-01,A1-01,A1,0.4,,,2026-08-07T13:16:16Z,2,finished,0.0,job_103,,,,1,textured_plate,cloud_file,64.72,2119,1,0,PETG,PETG,13,4,9921,10059.0,2026-08-07T16:03:55Z,2
+1148863043,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-07T14:25:37Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,20.67,677,1,0,PETG,PETG,14,4,3379,3459.0,2026-08-07T15:23:16Z,2
+1149051500,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-07T15:49:31Z,2,finished,0.0,job_078,,,,1,textured_plate,cloud_file,21.39,700,1,0,PETG,PETG,15,4,3493,3512.0,2026-08-07T16:48:03Z,2
+1149187999,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-07T16:51:07Z,2,finished,0.0,job_104,,,,1,textured_plate,cloud_file,7.94,260,1,0,PETG,PETG,16,4,1444,1519.0,2026-08-07T17:16:26Z,2
+1149230034,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-07T17:10:20Z,2,finished,0.0,job_105,,,,1,textured_plate,cloud_file,15.76,516,1,0,PETG,PETG,17,4,2646,2674.0,2026-08-07T17:54:54Z,2
+1150620168,A1mini-05,A1mini-05,A1 mini,0.6,,,2026-08-08T07:37:41Z,2,finished,0.0,job_106,,,,1,textured_plate,cloud_file,75.92,2485,1,0,PETG,PETG,7,5,12389,12544.0,2026-08-08T11:06:45Z,2
+1155706988,A1-01,A1-01,A1,0.4,,,2026-08-10T09:05:54Z,2,finished,0.0,job_097,,,,1,textured_plate,cloud_file,60.03,1964,1,0,PETG,PETG,9,0,9799,9982.0,2026-08-10T11:52:16Z,2
+1155914546,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-10T11:22:43Z,2,finished,0.0,job_107,,,,1,textured_plate,cloud_file,16.67,546,1,0,PETG,PETG,11,0,2851,3776.0,2026-08-10T12:25:39Z,2
+1156321449,A1-01,A1-01,A1,0.4,,,2026-08-10T14:45:23Z,2,finished,0.0,job_097,,,,1,textured_plate,cloud_file,60.03,1964,1,0,PETG,PETG,14,0,9799,9981.0,2026-08-10T17:31:44Z,2
+1156376343,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-10T15:09:30Z,2,finished,0.0,job_106,,,,1,textured_plate,cloud_file,77.14,2525,1,0,PETG,PETG,15,0,12803,12976.0,2026-08-10T18:45:46Z,2
+1156462188,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-10T15:46:52Z,3,failed_or_cancelled,1.0,job_108,,,,1,textured_plate,cloud_file,20.82,681,1,0,PETG,PETG,15,0,3390,310.0,2026-08-10T15:52:02Z,2
+1156475467,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-10T15:52:42Z,2,finished,0.0,job_108,,,,1,textured_plate,cloud_file,20.82,681,1,0,PETG,PETG,15,0,3390,3246.0,2026-08-10T16:46:48Z,2
+1158138037,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-11T07:41:50Z,2,finished,0.0,job_109,,,,1,textured_plate,cloud_file,176.39,5867,1,0,PETG,PETG,7,1,24785,24230.0,2026-08-11T14:25:40Z,2
+1158318566,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-11T09:54:11Z,2,finished,0.0,job_110,,,,1,textured_plate,cloud_file,13.55,443,1,0,PETG,PETG,9,1,3229,2423.0,2026-08-11T10:34:34Z,2
+1158370771,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-11T10:28:19Z,2,finished,0.0,job_111,,,,6,textured_plate,cloud_file,155.52,5091,1,0,PETG,PETG,10,1,21099,20997.0,2026-08-11T16:18:16Z,2
+1158378365,A1-01,A1-01,A1,0.4,,,2026-08-11T10:33:13Z,3,failed_or_cancelled,1.0,job_112,,,,5,textured_plate,cloud_file,237.83,7786,1,0,PETG,PETG,10,1,33232,22438.0,2026-08-11T16:47:11Z,2
+1158525500,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-11T11:58:34Z,2,finished,0.0,job_113,,,,1,textured_plate,cloud_file,59.11,1935,1,0,PETG,PETG,11,1,8449,8638.0,2026-08-11T14:22:32Z,2
+1158600975,P1S-01,P1S-01,P1S,0.4,,,2026-08-11T12:37:58Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,94.49,3093,1,0,PETG,PETG,12,1,8813,8968.0,2026-08-11T15:07:26Z,2
+1158852669,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-11T14:35:24Z,2,finished,0.0,job_114,,,,1,textured_plate,cloud_file,10.57,346,1,0,PETG,PETG,14,1,2106,2096.0,2026-08-11T15:10:20Z,2
+1158921342,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-11T15:05:21Z,2,finished,0.0,job_115,,,,4,textured_plate,cloud_file,237.85,7786,1,0,PETG,PETG,15,1,32853,32656.0,2026-08-12T00:09:37Z,2
+1158935625,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-08-11T15:11:33Z,2,finished,0.0,job_116,,,,2,textured_plate,cloud_file,28.36,928,1,0,PETG,PETG,15,1,4404,4223.0,2026-08-11T16:21:56Z,2
+1158990422,P1S-01,P1S-01,P1S,0.4,,,2026-08-11T15:35:19Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,25.8,844,1,0,PETG,PETG,15,1,4048,3932.0,2026-08-11T16:40:51Z,2
+1159716777,A1-01,A1-01,A1,0.4,,,2026-08-11T21:06:00Z,3,failed_or_cancelled,1.0,job_059,,,,1,textured_plate,cloud_file,58.29,1907,1,0,PETG,PETG,21,1,10030,1104.0,2026-08-11T21:24:24Z,2
+1160737160,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-12T08:22:33Z,2,finished,0.0,job_091,,,,3,textured_plate,cloud_file,37.29,1221,1,0,PETG,PETG,8,2,6091,4664.0,2026-08-12T09:40:17Z,2
+1160799125,P2S-01,P2S-01,P2S,0.4,,,2026-08-12T09:07:59Z,3,failed_or_cancelled,1.0,job_059,,,,1,textured_plate,cloud_file,46.05,1507,1,0,PETG,PETG,9,2,7132,8081.0,2026-08-12T11:22:40Z,2
+1160801799,P1S-01,P1S-01,P1S,0.4,,,2026-08-12T09:09:55Z,2,finished,0.0,job_059,,,,1,textured_plate,cloud_file,12.3,403,1,0,PETG,PETG,9,2,2365,2375.0,2026-08-12T09:49:30Z,2
+1161004826,P1S-01,P1S-01,P1S,0.4,,,2026-08-12T11:20:11Z,3,failed_or_cancelled,1.0,job_117,,,,1,textured_plate,cloud_file,135.39,4503,1,0,PETG,PETG,11,2,13329,2711.0,2026-08-12T12:05:22Z,2
+1161235653,P1S-01,P1S-01,P1S,0.4,,,2026-08-12T13:19:06Z,3,failed_or_cancelled,1.0,job_117,,,,1,textured_plate,cloud_file,135.39,4503,1,0,PETG,PETG,13,2,13329,16.0,2026-08-12T13:19:22Z,2
+1161252127,P2S-01,P2S-01,P2S,0.4,,,2026-08-12T13:26:51Z,3,failed_or_cancelled,1.0,job_117,,,,1,textured_plate,cloud_file,135.29,4500,1,0,PETG,PETG,13,2,13438,184.0,2026-08-12T13:29:55Z,2
+1161256311,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-12T13:28:49Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,61.35,2007,1,0,PETG,PETG,13,2,9506,310.0,2026-08-12T13:33:59Z,2
+1161267822,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-12T13:34:12Z,2,finished,0.0,job_104,,,,1,textured_plate,cloud_file,9.94,325,1,0,PETG,PETG,13,2,1738,1825.0,2026-08-12T14:04:37Z,2
+1161309662,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-12T13:53:33Z,2,finished,0.0,job_118,,,,4,textured_plate,cloud_file,39.79,1324,1,0,PETG,PETG,13,2,9158,9160.0,2026-08-12T16:26:13Z,2
+1161331374,P1S-01,P1S-01,P1S,0.4,,,2026-08-12T14:03:23Z,2,finished,0.0,job_119,,,,1,textured_plate,cloud_file,133.15,4428,1,0,PETG,PETG,14,2,13185,13475.0,2026-08-12T17:47:58Z,2
+1161367402,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-12T14:19:34Z,3,failed_or_cancelled,1.0,job_108,,,,1,textured_plate,cloud_file,21.96,719,1,0,PETG,PETG,14,2,3558,695.0,2026-08-12T14:31:09Z,2
+1161421658,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-12T14:43:38Z,2,finished,0.0,job_108,,,,1,textured_plate,cloud_file,23.16,758,1,0,PETG,PETG,14,2,3707,3606.0,2026-08-12T15:43:44Z,2
+1161469185,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-12T15:04:36Z,2,finished,0.0,job_120,,,,1,textured_plate,cloud_file,7.5,246,1,0,PETG,PETG,15,2,1882,1632.0,2026-08-12T15:31:48Z,2
+1161477951,P2S-01,P2S-01,P2S,0.4,,,2026-08-12T15:08:25Z,2,finished,0.0,job_086,,,,1,textured_plate,cloud_file,58.13,1903,1,0,PETG,PETG,15,2,11601,12030.0,2026-08-12T18:28:55Z,2
+1161553800,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-12T15:41:36Z,2,finished,0.0,job_106,,,,1,textured_plate,cloud_file,77.13,2525,1,0,PETG,PETG,15,2,12790,52335.0,2026-08-13T06:13:51Z,2
+1161600668,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-12T16:02:24Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,60.14,1969,1,0,PETG,PETG,16,2,9613,9357.0,2026-08-12T18:38:21Z,2
+1161642191,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-12T16:20:48Z,3,failed_or_cancelled,1.0,job_121,,,,1,textured_plate,cloud_file,21.76,712,1,0,PETG,PETG,16,2,3545,54660.0,2026-08-13T07:31:48Z,2
+1163214947,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-13T08:01:25Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,60.91,1994,1,0,PETG,PETG,8,3,10850,10966.0,2026-08-13T11:04:11Z,2
+1163547852,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-13T11:40:21Z,2,finished,0.0,job_104,,,,1,textured_plate,cloud_file,9.89,324,1,0,PETG,PETG,11,3,1768,1853.0,2026-08-13T12:11:14Z,2
+1163750545,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-13T13:23:24Z,2,finished,0.0,job_121,,,,1,textured_plate,cloud_file,21.76,712,1,0,PETG,PETG,13,3,3545,3685.0,2026-08-13T14:24:49Z,2
+1163776540,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-13T13:35:38Z,3,failed_or_cancelled,1.0,job_108,,,,1,textured_plate,cloud_file,23.16,758,1,0,PETG,PETG,13,3,3708,10.0,2026-08-13T13:35:48Z,2
+1163781720,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-13T13:38:00Z,3,failed_or_cancelled,1.0,job_108,,,,1,textured_plate,cloud_file,23.16,758,1,0,PETG,PETG,13,3,3708,1.0,2026-08-13T13:38:01Z,2
+1163786372,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-13T13:40:10Z,3,failed_or_cancelled,1.0,job_108,,,,1,textured_plate,cloud_file,23.16,758,1,0,PETG,PETG,13,3,3708,0.0,2026-08-13T13:40:10Z,2
+1163788852,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-13T13:41:20Z,2,finished,0.0,job_108,,,,1,textured_plate,cloud_file,23.16,758,1,0,PETG,PETG,13,3,3708,3824.0,2026-08-13T14:45:04Z,2
+1163868426,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-13T14:17:37Z,3,failed_or_cancelled,1.0,job_122,,,,1,textured_plate,cloud_file,126.06,4127,1,0,PETG,PETG,14,3,20755,2424.0,2026-08-13T14:58:01Z,2
+1163909414,P1S-01,P1S-01,P1S,0.4,,,2026-08-13T14:35:51Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,522.34,17099,1,0,PETG,PETG,14,3,47836,48305.0,2026-08-14T04:00:56Z,2
+1163917013,P2S-01,P2S-01,P2S,0.4,,,2026-08-13T14:39:15Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,522.24,17096,1,0,PETG,PETG,14,3,48054,49766.0,2026-08-14T04:28:41Z,2
+1165689260,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-14T07:23:13Z,2,finished,0.0,job_106,,,,1,textured_plate,cloud_file,25.5,835,1,0,PETG,PETG,7,4,4311,3811.0,2026-08-14T08:26:44Z,2
+1165845532,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-14T09:19:45Z,2,finished,0.0,job_123,,,,1,textured_plate,cloud_file,117.87,3859,1,0,PETG,PETG,9,4,17355,17185.0,2026-08-14T14:06:10Z,2
+1166357252,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-14T14:01:06Z,2,finished,0.0,job_105,,,,1,textured_plate,cloud_file,24.14,790,1,0,PETG,PETG,14,4,3901,3966.0,2026-08-14T15:07:12Z,2
+1166444077,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-14T14:39:57Z,2,finished,0.0,job_121,,,,1,textured_plate,cloud_file,21.76,712,1,0,PETG,PETG,14,4,3535,3711.0,2026-08-14T15:41:48Z,2
+1166524987,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-14T15:15:55Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,65.55,2146,1,0,PETG,PETG,15,4,11505,11597.0,2026-08-14T18:29:12Z,2
+1166702072,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-14T16:35:39Z,2,finished,0.0,job_105,,,,1,textured_plate,cloud_file,23.82,780,1,0,PETG,PETG,16,4,3802,3807.0,2026-08-14T17:39:06Z,2
+1166704734,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-14T16:36:55Z,2,finished,0.0,job_121,,,,1,textured_plate,cloud_file,21.76,712,1,0,PETG,PETG,16,4,3535,3614.0,2026-08-14T17:37:09Z,2
+1173389077,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-17T09:22:44Z,2,finished,0.0,job_104,,,,1,textured_plate,cloud_file,10.21,334,1,0,PETG,PETG,9,0,1839,1947.0,2026-08-17T09:55:11Z,2
+1173452276,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-17T10:06:33Z,2,finished,0.0,job_104,,,,1,textured_plate,cloud_file,10.21,334,1,0,PETG,PETG,10,0,1840,1911.0,2026-08-17T10:38:24Z,2
+1175848740,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-18T07:49:06Z,2,finished,0.0,job_124,,,,1,textured_plate,cloud_file,10.24,335,1,0,PETG,PETG,7,1,1805,1814.0,2026-08-18T08:19:20Z,2
+1176093030,P1S-01,P1S-01,P1S,0.4,,,2026-08-18T10:37:13Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,545.13,17845,1,0,PETG,PETG,10,1,55926,57188.0,2026-08-19T02:30:21Z,2
+1176094027,P2S-01,P2S-01,P2S,0.4,,,2026-08-18T10:37:47Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,545.03,17842,1,0,PETG,PETG,10,1,56385,58156.0,2026-08-19T02:47:03Z,2
+1176097235,A1-01,A1-01,A1,0.4,,,2026-08-18T10:39:47Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,545.12,17845,1,0,PETG,PETG,10,1,76437,75481.0,2026-08-19T07:37:48Z,2
+1176140267,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-18T11:04:56Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,148.42,4859,1,0,PETG,PETG,11,1,21977,1250.0,2026-08-18T11:25:46Z,2
+1176142744,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-18T11:06:22Z,2,finished,0.0,job_120,,,,1,textured_plate,cloud_file,2.75,90,1,0,PETG,PETG,11,1,996,1008.0,2026-08-18T11:23:10Z,2
+1176374636,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-18T13:04:35Z,2,finished,0.0,job_125,,,,1,textured_plate,cloud_file,17.48,581,1,0,PETG,PETG,13,1,3976,3288.0,2026-08-18T13:59:23Z,2
+1176392783,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-18T13:13:02Z,2,finished,0.0,job_126,,,,1,textured_plate,cloud_file,18.17,595,1,0,PETG,PETG,13,1,2802,2875.0,2026-08-18T14:00:57Z,2
+1176429496,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-18T13:29:47Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.07,202,1,0,PLA,PLA,13,1,2366,2401.0,2026-08-18T14:09:48Z,2
+1176525127,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-18T14:12:26Z,2,finished,0.0,job_125,,,,1,textured_plate,cloud_file,13.1,436,1,0,PETG,PETG,14,1,3838,3139.0,2026-08-18T15:04:45Z,2
+1176596581,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-18T14:43:09Z,2,finished,0.0,job_126,,,,1,textured_plate,cloud_file,12.29,401,1,0,PETG,PETG,14,1,2065,2063.0,2026-08-18T15:17:32Z,2
+1178366781,P1S-01,P1S-01,P1S,0.4,,,2026-08-19T06:52:44Z,2,finished,0.0,job_127,,,,1,textured_plate,cloud_file,328.82,10764,1,0,PETG,PETG,6,2,26403,26720.0,2026-08-19T14:18:04Z,2
+1178640795,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-19T10:12:00Z,2,finished,0.0,job_125,,,,1,textured_plate,cloud_file,17.57,584,1,0,PETG,PETG,10,2,3982,3161.0,2026-08-19T11:04:41Z,2
+1178723774,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-19T11:02:20Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,126.87,4220,1,0,PETG,PETG,11,2,15186,15239.0,2026-08-19T15:16:19Z,2
+1178734132,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-19T11:08:17Z,2,finished,0.0,job_125,,,,1,textured_plate,cloud_file,14.68,488,1,0,PETG,PETG,11,2,3880,3166.0,2026-08-19T12:01:03Z,2
+1178819181,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-19T11:54:11Z,2,finished,0.0,job_121,,,,1,textured_plate,cloud_file,21.76,712,1,0,PETG,PETG,11,2,3535,3601.0,2026-08-19T12:54:12Z,2
+1178845296,A1-01,A1-01,A1,0.4,,,2026-08-19T12:07:44Z,2,finished,0.0,job_128,,,,1,textured_plate,cloud_file,6.51,213,1,0,PETG,PETG,12,2,2735,2703.0,2026-08-19T12:52:47Z,2
+1178845878,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-19T12:08:02Z,2,finished,0.0,job_129,,,,1,textured_plate,cloud_file,105.26,3501,1,0,PETG,PETG,12,2,13069,12139.0,2026-08-19T15:30:21Z,2
+1178977639,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-19T13:10:59Z,2,finished,0.0,job_104,,,,1,textured_plate,cloud_file,9.81,321,1,0,PETG,PETG,13,2,1790,1778.0,2026-08-19T13:40:37Z,2
+1179012848,A1-01,A1-01,A1,0.4,,,2026-08-19T13:27:02Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,545.12,17845,1,0,PETG,PETG,13,2,76437,75465.0,2026-08-20T10:24:47Z,2
+1179072695,P2S-01,P2S-01,P2S,0.4,,,2026-08-19T13:53:39Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,545.03,17842,1,0,PETG,PETG,13,2,56352,58165.0,2026-08-20T06:03:04Z,2
+1179132018,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-19T14:19:18Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,31.5,1031,1,0,PETG,PETG,14,2,6182,6145.0,2026-08-19T16:01:43Z,2
+1179143319,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-19T14:24:09Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,126.47,4140,1,0,PETG,PETG,14,2,17715,17882.0,2026-08-19T19:22:11Z,2
+1179419216,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-19T16:20:38Z,2,finished,0.0,job_130,,,,2,textured_plate,cloud_file,5.08,166,1,0,PETG,PETG,16,2,1365,1407.0,2026-08-19T16:44:05Z,2
+1179475433,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-19T16:44:26Z,2,finished,0.0,job_130,,,,2,textured_plate,cloud_file,5.25,172,1,0,PETG,PETG,16,2,1316,1357.0,2026-08-19T17:07:03Z,2
+1179673215,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-19T18:09:28Z,2,finished,0.0,job_044,,,,1,textured_plate,cloud_file,29.88,977,1,0,PETG,PETG,18,2,6042,6233.0,2026-08-19T19:53:21Z,2
+1179682933,P1S-01,P1S-01,P1S,0.4,,,2026-08-19T18:13:43Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,545.13,17845,1,0,PETG,PETG,18,2,55883,63753.0,2026-08-20T11:56:16Z,2
+1181480842,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-20T12:17:57Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,74.72,2446,1,0,PETG,PETG,12,3,10598,12318.0,2026-08-20T15:43:15Z,2
+1181513620,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-20T12:33:44Z,2,finished,0.0,job_131,,,,2,textured_plate,cloud_file,6.42,210,1,0,PETG,PETG,12,3,1406,1457.0,2026-08-20T12:58:01Z,2
+1181603069,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-20T13:15:22Z,2,finished,0.0,job_132,,,,2,textured_plate,cloud_file,9.77,320,1,0,PETG,PETG,13,3,2543,2616.0,2026-08-20T13:58:58Z,2
+1181752472,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-20T14:20:52Z,2,finished,0.0,job_133,,,,1,textured_plate,cloud_file,16.43,538,1,0,PETG,PETG,14,3,3930,4139.0,2026-08-20T15:29:51Z,2
+1181774192,P2S-01,P2S-01,P2S,0.4,,,2026-08-20T14:30:03Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,19.87,650,1,0,PETG,PETG,14,3,3487,3492.0,2026-08-20T15:28:15Z,2
+1182022548,P1S-01,P1S-01,P1S,0.4,,,2026-08-20T16:14:07Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,121.01,3961,1,0,PETG,PETG,16,3,13432,14053.0,2026-08-20T20:08:20Z,2
+1182039847,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-20T16:21:23Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,132.75,4346,1,0,PETG,PETG,16,3,18786,18976.0,2026-08-20T21:37:39Z,2
+1183645148,P2S-01,P2S-01,P2S,0.4,,,2026-08-21T07:36:50Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,19.87,650,1,0,PETG,PETG,7,4,3487,3674.0,2026-08-21T08:38:04Z,2
+1183680616,A1-01,A1-01,A1,0.4,,,2026-08-21T08:02:34Z,2,finished,0.0,job_134,,,,1,textured_plate,cloud_file,43.03,1409,1,0,PETG,PETG,8,4,7168,7226.0,2026-08-21T10:03:00Z,2
+1183691022,P1S-01,P1S-01,P1S,0.4,,,2026-08-21T08:10:00Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,119.32,3906,1,0,PETG,PETG,8,4,18390,19574.0,2026-08-21T13:36:14Z,2
+1183766462,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-21T09:03:06Z,2,finished,0.0,job_135,,,,1,textured_plate,cloud_file,24.4,799,1,0,PETG,PETG,9,4,3359,3411.0,2026-08-21T09:59:57Z,2
+1183901630,P2S-01,P2S-01,P2S,0.4,,,2026-08-21T10:30:22Z,2,finished,0.0,job_134,,,,1,textured_plate,cloud_file,42.55,1393,1,0,PETG,PETG,10,4,5547,5688.0,2026-08-21T12:05:10Z,2
+1183961174,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-21T11:04:44Z,2,finished,0.0,job_105,,,,1,textured_plate,cloud_file,24.11,789,1,0,PETG,PETG,11,4,3854,3738.0,2026-08-21T12:07:02Z,2
+1184109146,P2S-01,P2S-01,P2S,0.4,,,2026-08-21T12:20:23Z,2,finished,0.0,job_136,,,,1,textured_plate,cloud_file,76.13,2492,1,0,PETG,PETG,12,4,7916,6750.0,2026-08-21T14:12:53Z,2
+1184299277,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-21T13:46:38Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,77.65,2542,1,0,PETG,PETG,13,4,11053,11174.0,2026-08-21T16:52:52Z,2
+1184821679,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-21T17:29:11Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,77.91,2550,1,0,PETG,PETG,17,4,11156,11236.0,2026-08-21T20:36:27Z,2
+1185204544,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-21T20:27:28Z,2,finished,0.0,job_137,,,,1,textured_plate,cloud_file,19.61,642,1,0,PETG,PETG,20,4,8970,9119.0,2026-08-21T22:59:27Z,2
+1185230787,P2S-01,P2S-01,P2S,0.4,,,2026-08-21T20:40:28Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,104.59,3424,1,0,PETG,PETG,20,4,13243,13811.0,2026-08-22T00:30:39Z,2
+1191472118,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-08-24T06:24:05Z,3,failed_or_cancelled,1.0,job_137,,,,1,textured_plate,cloud_file,19.61,642,1,0,PETG,PETG,6,0,8970,124.0,2026-08-24T06:26:09Z,2
+1191474873,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-08-24T06:26:25Z,2,finished,0.0,job_137,,,,1,textured_plate,cloud_file,80.55,2637,1,0,PETG,PETG,6,0,13587,13541.0,2026-08-24T10:12:06Z,2
+1191554013,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-24T07:29:12Z,2,finished,0.0,job_138,,,,1,textured_plate,cloud_file,26.64,872,1,0,PETG,PETG,7,0,4066,4358.0,2026-08-24T08:41:50Z,2
+1191746463,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-24T09:47:40Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,81.52,2669,1,0,PETG,PETG,9,0,11541,38.0,2026-08-24T09:48:18Z,2
+1191749648,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-24T09:49:41Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,81.52,2669,1,0,PETG,PETG,9,0,11466,7618.0,2026-08-24T11:56:39Z,2
+1192092029,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-24T12:57:05Z,2,finished,0.0,job_137,,,,1,textured_plate,cloud_file,87.34,2859,1,0,PETG,PETG,12,0,14707,14753.0,2026-08-24T17:02:58Z,2
+1192484968,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-24T15:46:04Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.04,198,1,0,PETG,PETG,15,0,2485,2513.0,2026-08-24T16:27:57Z,2
+1194256967,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-25T08:01:27Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.08,199,1,0,PETG,PETG,8,1,2488,2522.0,2026-08-25T08:43:29Z,2
+1194303334,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-25T08:35:06Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,58.7,1922,1,0,PETG,PETG,8,1,8316,8825.0,2026-08-25T11:02:11Z,2
+1194333518,A1-01,A1-01,A1,0.4,,,2026-08-25T08:56:24Z,2,finished,0.0,job_139,,,,1,textured_plate,cloud_file,79.84,2614,1,0,PETG,PETG,8,1,13954,13148.0,2026-08-25T12:35:32Z,2
+1194386758,P2S-01,P2S-01,P2S,0.4,,,2026-08-25T09:32:23Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,83.11,2721,1,0,PETG,PETG,9,1,8988,9414.0,2026-08-25T12:09:17Z,2
+1194606142,P1S-01,P1S-01,P1S,0.4,,,2026-08-25T11:40:09Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,522.34,17099,1,0,PETG,PETG,11,1,48088,48821.0,2026-08-26T01:13:50Z,2
+1194613888,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-25T11:43:59Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,116.66,3819,1,0,PETG,PETG,11,1,16142,16276.0,2026-08-25T16:15:15Z,2
+1194673109,P2S-01,P2S-01,P2S,0.4,,,2026-08-25T12:13:17Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,58.57,1918,1,0,PETG,PETG,12,1,6346,6602.0,2026-08-25T14:03:19Z,2
+1194899515,A1-01,A1-01,A1,0.4,,,2026-08-25T13:55:58Z,3,failed_or_cancelled,1.0,job_140,,,,1,textured_plate,cloud_file,51.96,1701,1,0,PETG,PETG,13,1,12073,2189.0,2026-08-25T14:32:27Z,2
+1194987892,A1-01,A1-01,A1,0.4,,,2026-08-25T14:33:16Z,2,finished,0.0,job_140,,,,1,textured_plate,cloud_file,58.21,1905,1,0,PETG,PETG,14,1,13583,13446.0,2026-08-25T18:17:22Z,2
+1195173500,P2S-01,P2S-01,P2S,0.4,,,2026-08-25T15:49:39Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,85.81,2809,1,0,PETG,PETG,15,1,9790,10253.0,2026-08-25T18:40:32Z,2
+1196964826,P1S-01,P1S-01,P1S,0.4,,,2026-08-26T08:23:52Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,576.83,18883,1,0,PETG,PETG,8,2,60941,62800.0,2026-08-27T01:50:32Z,2
+1196977375,P2S-01,P2S-01,P2S,0.4,,,2026-08-26T08:32:48Z,3,failed_or_cancelled,1.0,job_141,,,,1,textured_plate,cloud_file,87.32,2859,1,0,PETG,PETG,8,2,11358,18.0,2026-08-26T08:33:06Z,2
+1196978151,P2S-01,P2S-01,P2S,0.4,,,2026-08-26T08:33:22Z,2,finished,0.0,job_141,,,,1,textured_plate,cloud_file,87.32,2859,1,0,PETG,PETG,8,2,11358,11645.0,2026-08-26T11:47:27Z,2
+1197006311,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-26T08:53:10Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,9.56,313,1,0,PETG,PETG,8,2,2205,2309.0,2026-08-26T09:31:39Z,2
+1197210886,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-26T11:00:25Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.11,200,1,0,PETG,PETG,11,2,2513,2551.0,2026-08-26T11:42:56Z,2
+1197251170,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-26T11:22:00Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,4.76,156,1,0,PETG,PETG,11,2,1070,1140.0,2026-08-26T11:41:00Z,2
+1197291644,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-26T11:42:52Z,2,finished,0.0,job_141,,,,1,textured_plate,cloud_file,87.44,2862,1,0,PETG,PETG,11,2,13516,17634.0,2026-08-26T16:36:46Z,2
+1197323449,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-08-26T11:58:38Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,90.06,2948,1,0,PETG,PETG,11,2,13964,14274.0,2026-08-26T15:56:32Z,2
+1197404557,A1-01,A1-01,A1,0.4,,,2026-08-26T12:37:27Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,1.78,57,1,0,PETG,PETG,12,2,1689,1499.0,2026-08-26T13:02:26Z,2
+1197433053,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-26T12:50:43Z,2,finished,0.0,job_098,,,,1,textured_plate,cloud_file,6.11,200,1,0,PETG,PETG,12,2,2495,2557.0,2026-08-26T13:33:20Z,2
+1197503236,A1mini-01,A1mini-01,A1 mini,0.4,D010,D010,2026-08-26T13:22:25Z,2,finished,0.0,"0.2mm layer, 2 walls, 15% infill",0.2,2.0,15.0,1,textured_plate,cloud_file,11.48,376,1,0,PETG,PETG,13,2,3650,3564.0,2026-08-26T14:21:49Z,2
+1197672197,A1-01,A1-01,A1,0.4,,,2026-08-26T14:34:52Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,3.7,121,1,0,PETG,PETG,14,2,1196,1181.0,2026-08-26T14:54:33Z,2
+1197880724,A1-01,A1-01,A1,0.4,,,2026-08-26T16:01:20Z,3,failed_or_cancelled,1.0,job_142,,,,1,textured_plate,cloud_file,89.64,3055,1,0,TPU,TPU,16,2,28765,367.0,2026-08-26T16:07:27Z,2
+1197912906,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-26T16:14:56Z,2,finished,0.0,job_143,,,,1,textured_plate,cloud_file,24.22,793,1,0,PETG,PETG,16,2,7866,8248.0,2026-08-26T18:32:24Z,2
+1197943756,A1-01,A1-01,A1,0.4,,,2026-08-26T16:27:49Z,2,finished,0.0,job_142,,,,1,textured_plate,cloud_file,89.64,3055,1,0,TPU,TPU,16,2,28796,28945.0,2026-08-27T00:30:14Z,2
+1199657783,P1S-01,P1S-01,P1S,0.4,,,2026-08-27T08:45:03Z,2,finished,0.0,job_142,,,,1,textured_plate,cloud_file,90.88,3047,1,0,TPU,TPU,8,3,25221,25498.0,2026-08-27T15:50:01Z,2
+1199887550,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-27T11:08:45Z,2,finished,0.0,job_144,,,,1,textured_plate,cloud_file,48.36,1583,1,0,PETG,PETG,11,3,15150,15913.0,2026-08-27T15:33:58Z,2
+1200059550,P2S-01,P2S-01,P2S,0.4,,,2026-08-27T12:34:32Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,43.62,1428,1,0,PETG,PETG,12,3,4365,4426.0,2026-08-27T13:48:18Z,2
+1202438413,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-28T10:09:45Z,2,finished,0.0,job_145,,,,1,textured_plate,cloud_file,20.08,657,1,0,PETG,PETG,10,4,3630,3711.0,2026-08-28T11:11:36Z,2
+1202487617,P2S-01,P2S-01,P2S,0.4,,,2026-08-28T10:39:10Z,2,finished,0.0,job_146,,,,1,textured_plate,cloud_file,0.63,20,1,0,PETG,PETG,10,4,800,637.0,2026-08-28T10:49:47Z,2
+1202545608,P2S-01,P2S-01,P2S,0.4,,,2026-08-28T11:11:27Z,2,finished,0.0,job_146,,,,1,textured_plate,cloud_file,2.5,82,1,0,PETG,PETG,11,4,1588,1192.0,2026-08-28T11:31:19Z,2
+1203134130,A1-01,A1-01,A1,0.4,,,2026-08-28T15:33:12Z,3,failed_or_cancelled,1.0,job_147,,,,1,textured_plate,cloud_file,45.51,1490,1,0,PETG,PETG,15,4,7307,444.0,2026-08-28T15:40:36Z,2
+1203160140,A1-01,A1-01,A1,0.4,,,2026-08-28T15:44:06Z,2,finished,0.0,job_147,,,,1,textured_plate,cloud_file,46.46,1521,1,0,PETG,PETG,15,4,7440,7280.0,2026-08-28T17:45:26Z,2
+1203199025,P2S-01,P2S-01,P2S,0.4,,,2026-08-28T16:00:24Z,2,finished,0.0,job_052,,,,8,textured_plate,cloud_file,579.63,18975,1,0,PETG,PETG,16,4,59593,229916.0,2026-08-31T07:52:20Z,2
+1203207831,P1S-01,P1S-01,P1S,0.4,,,2026-08-28T16:04:03Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,517.63,16945,1,0,PETG,PETG,16,4,47244,47968.0,2026-08-29T05:23:31Z,2
+1203379522,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-28T17:17:03Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,51.66,1691,1,0,PETG,PETG,17,4,13474,14118.0,2026-08-28T21:12:21Z,2
+1210269972,P1S-01,P1S-01,P1S,0.4,,,2026-08-31T06:58:07Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,517.63,16945,1,0,PETG,PETG,6,0,47244,47957.0,2026-08-31T20:17:24Z,2
+1210365112,P2S-01,P2S-01,P2S,0.4,,,2026-08-31T08:08:45Z,3,failed_or_cancelled,1.0,job_052,,,,9,textured_plate,cloud_file,694.66,22741,1,0,PETG,PETG,8,0,73746,46.0,2026-08-31T08:09:31Z,2
+1210366432,P2S-01,P2S-01,P2S,0.4,,,2026-08-31T08:09:43Z,2,finished,0.0,job_052,,,,9,textured_plate,cloud_file,694.66,22741,1,0,PETG,PETG,8,0,73746,76675.0,2026-09-01T05:27:38Z,2
+1210467879,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-31T09:19:53Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,61.41,2010,1,0,PETG,PETG,9,0,14607,15168.0,2026-08-31T13:32:41Z,2
+1210536831,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-31T10:03:42Z,2,finished,0.0,job_148,,,,1,textured_plate,cloud_file,22.84,748,1,0,PETG,PETG,10,0,4508,4610.0,2026-08-31T11:20:32Z,2
+1210689344,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-08-31T11:29:28Z,2,finished,0.0,job_149,,,,1,textured_plate,cloud_file,7.41,243,1,0,PETG,PETG,11,0,2032,1932.0,2026-08-31T12:01:40Z,2
+1210768074,A1-01,A1-01,A1,0.4,,,2026-08-31T12:08:58Z,2,finished,0.0,job_150,,,,1,textured_plate,cloud_file,47.69,1561,1,0,PETG,PETG,12,0,7552,7358.0,2026-08-31T14:11:36Z,2
+1210901420,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-08-31T13:10:33Z,2,finished,0.0,job_149,,,,1,textured_plate,cloud_file,7.41,243,1,0,PETG,PETG,13,0,2032,1899.0,2026-08-31T13:42:12Z,2
+1210903781,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-08-31T13:11:37Z,2,finished,0.0,job_149,,,,1,textured_plate,cloud_file,7.41,243,1,0,PETG,PETG,13,0,2032,5492.0,2026-08-31T14:43:09Z,2
+1210906554,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-31T13:12:52Z,2,finished,0.0,job_149,,,,1,textured_plate,cloud_file,7.41,243,1,0,PETG,PETG,13,0,2032,1894.0,2026-08-31T13:44:26Z,2
+1211026617,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-08-31T14:03:55Z,2,finished,0.0,job_151,,,,1,textured_plate,cloud_file,27.65,905,1,0,PETG,PETG,14,0,5112,3138.0,2026-08-31T14:56:13Z,2
+1211128136,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-08-31T14:44:59Z,2,finished,0.0,job_152,,,,1,textured_plate,cloud_file,22.09,723,1,0,PETG,PETG,14,0,4435,4326.0,2026-08-31T15:57:05Z,2
+1211195640,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-08-31T15:11:49Z,2,finished,0.0,job_153,,,,1,textured_plate,cloud_file,14.75,483,1,0,PETG,PETG,15,0,3282,3315.0,2026-08-31T16:07:04Z,2
+1211246579,A1-01,A1-01,A1,0.4,,,2026-08-31T15:32:02Z,2,finished,0.0,job_150,,,,1,textured_plate,cloud_file,48.17,1577,1,0,PETG,PETG,15,0,7576,7443.0,2026-08-31T17:36:05Z,2
+1213161900,A1-01,A1-01,A1,0.4,,,2026-09-01T08:52:28Z,3,failed_or_cancelled,1.0,job_150,,,,1,textured_plate,cloud_file,48.09,1574,1,0,PETG,PETG,8,1,7586,1907.0,2026-09-01T09:24:15Z,2
+1213182755,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-09-01T09:07:18Z,2,finished,0.0,job_154,,,,1,textured_plate,cloud_file,8.19,268,1,0,PETG,PETG,9,1,2157,2045.0,2026-09-01T09:41:23Z,2
+1213183639,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-01T09:07:54Z,2,finished,0.0,job_154,,,,1,textured_plate,cloud_file,8.19,268,1,0,PETG,PETG,9,1,2157,2033.0,2026-09-01T09:41:47Z,2
+1213188115,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-01T09:11:00Z,2,finished,0.0,job_154,,,,1,textured_plate,cloud_file,8.19,268,1,0,PETG,PETG,9,1,2157,2056.0,2026-09-01T09:45:16Z,2
+1213188601,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-01T09:11:20Z,2,finished,0.0,job_154,,,,1,textured_plate,cloud_file,8.19,268,1,0,PETG,PETG,9,1,2157,2083.0,2026-09-01T09:46:03Z,2
+1213189735,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-01T09:12:07Z,2,finished,0.0,job_154,,,,1,textured_plate,cloud_file,8.19,268,1,0,PETG,PETG,9,1,2157,2297.0,2026-09-01T09:50:24Z,2
+1213211681,A1-01,A1-01,A1,0.4,,,2026-09-01T09:26:53Z,2,finished,0.0,job_150,,,,1,textured_plate,cloud_file,48.08,1574,1,0,PETG,PETG,9,1,7595,10373.0,2026-09-01T12:19:46Z,2
+1213270167,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-09-01T10:04:41Z,2,finished,0.0,job_155,,,,1,textured_plate,cloud_file,8.77,287,1,0,PETG,PETG,10,1,2253,2082.0,2026-09-01T10:39:23Z,2
+1213381591,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-09-01T11:09:20Z,2,finished,0.0,job_156,,,,1,textured_plate,cloud_file,17.46,572,1,0,PETG,PETG,11,1,3775,3647.0,2026-09-01T12:10:07Z,2
+1213382665,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-01T11:09:55Z,2,finished,0.0,job_156,,,,1,textured_plate,cloud_file,17.46,572,1,0,PETG,PETG,11,1,3775,3669.0,2026-09-01T12:11:04Z,2
+1213387595,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-01T11:12:35Z,2,finished,0.0,job_156,,,,1,textured_plate,cloud_file,17.46,572,1,0,PETG,PETG,11,1,3775,3679.0,2026-09-01T12:13:54Z,2
+1213429972,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-01T11:34:27Z,2,finished,0.0,job_156,,,,1,textured_plate,cloud_file,17.46,572,1,0,PETG,PETG,11,1,3775,3703.0,2026-09-01T12:36:10Z,2
+1213626205,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-01T13:07:09Z,3,failed_or_cancelled,1.0,job_154,,,,1,textured_plate,cloud_file,8.19,268,1,0,PETG,PETG,13,1,2157,300.0,2026-09-01T13:12:09Z,2
+1213949726,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-01T15:23:00Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,143.69,4704,1,0,PETG,PETG,15,1,21141,21609.0,2026-09-01T21:23:09Z,2
+1214053844,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-01T16:05:19Z,2,finished,0.0,job_157,,,,1,textured_plate,cloud_file,16.3,534,1,0,PETG,PETG,16,1,3601,3548.0,2026-09-01T17:04:27Z,2
+1214085337,A1-01,A1-01,A1,0.4,,,2026-09-01T16:18:17Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,124.66,4081,1,0,PETG,PETG,16,1,17970,17242.0,2026-09-01T21:05:39Z,2
+1215857608,P2S-01,P2S-01,P2S,0.4,,,2026-09-02T08:35:27Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,517.54,16942,1,0,PETG,PETG,8,2,47394,40162.0,2026-09-02T19:44:49Z,2
+1216096151,A1-01,A1-01,A1,0.4,,,2026-09-02T11:06:26Z,2,finished,0.0,job_150,,,,1,textured_plate,cloud_file,48.07,1574,1,0,PETG,PETG,11,2,7610,7395.0,2026-09-02T13:09:41Z,2
+1216118426,P1S-01,P1S-01,P1S,0.4,,,2026-09-02T11:18:12Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,143.67,4703,1,0,PETG,PETG,11,2,16753,17520.0,2026-09-02T16:10:12Z,2
+1216126604,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-02T11:22:25Z,2,finished,0.0,job_158,,,,1,textured_plate,cloud_file,34.82,1140,1,0,PETG,PETG,11,2,7487,7165.0,2026-09-02T13:21:50Z,2
+1216152656,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-02T11:35:39Z,2,finished,0.0,job_158,,,,2,textured_plate,cloud_file,25.5,835,1,0,PETG,PETG,11,2,4063,4113.0,2026-09-02T12:44:12Z,2
+1216575578,A1-01,A1-01,A1,0.4,,,2026-09-02T14:41:37Z,2,finished,0.0,job_158,,,,1,textured_plate,cloud_file,35.5,1190,1,0,TPU,TPU,14,2,11210,10408.0,2026-09-02T17:35:05Z,2
+1216625654,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-02T15:01:41Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,129.59,4242,1,0,PETG,PETG,15,2,18113,17924.0,2026-09-02T20:00:25Z,2
+1216768816,A1mini-01,A1mini-01,A1 mini,0.4,D011,D011,2026-09-02T15:58:42Z,2,finished,0.0,job_159,,,,1,textured_plate,cloud_file,130.56,4275,4,1,PETG,PETG,15,2,40515,35686.0,2026-09-03T01:53:28Z,2
+1216935748,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-02T17:05:36Z,2,finished,0.0,job_160,,,,1,textured_plate,cloud_file,7.4,242,1,0,PETG,PETG,17,2,1985,1926.0,2026-09-02T17:37:42Z,2
+1216968485,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-02T17:18:50Z,2,finished,0.0,job_161,,,,1,textured_plate,cloud_file,7.69,252,1,0,PETG,PETG,17,2,4293,4172.0,2026-09-02T18:28:22Z,2
+1218720183,P1S-01,P1S-01,P1S,0.4,,,2026-09-03T09:58:30Z,2,finished,0.0,job_162,,,,1,textured_plate,cloud_file,91.95,3010,1,0,PETG,PETG,9,3,10939,11139.0,2026-09-03T13:04:09Z,2
+1219083562,P2S-01,P2S-01,P2S,0.4,,,2026-09-03T13:04:55Z,3,failed_or_cancelled,1.0,job_163,,,,2,textured_plate,cloud_file,444.2,14541,1,0,PETG,PETG,13,3,47318,1508.0,2026-09-03T13:30:03Z,2
+1219227600,P1S-01,P1S-01,P1S,0.4,,,2026-09-03T14:06:27Z,3,failed_or_cancelled,1.0,job_164,,,,1,textured_plate,cloud_file,397.27,13319,1,0,TPU,TPU,14,3,51783,1110.0,2026-09-03T14:24:57Z,2
+1219488963,P1S-01,P1S-01,P1S,0.4,,,2026-09-03T15:52:18Z,3,failed_or_cancelled,1.0,job_164,,,,1,textured_plate,cloud_file,397.27,13319,1,0,TPU,TPU,15,3,51783,1037.0,2026-09-03T16:09:35Z,2
+1219509889,A1-01,A1-01,A1,0.4,,,2026-09-03T16:00:48Z,2,finished,0.0,job_165,,,,1,textured_plate,cloud_file,1.94,63,1,0,PETG,PETG,16,3,1203,1178.0,2026-09-03T16:20:26Z,2
+1219551534,A1mini-01,A1mini-01,A1 mini,0.4,D011,D011,2026-09-03T16:17:36Z,3,failed_or_cancelled,1.0,job_159,,,,1,textured_plate,cloud_file,118.45,3879,4,1,PETG,PETG,16,3,38687,66694.0,2026-09-04T10:49:10Z,2
+1219562000,P1S-01,P1S-01,P1S,0.4,,,2026-09-03T16:21:53Z,3,failed_or_cancelled,1.0,job_164,,,,1,textured_plate,cloud_file,397.27,13319,1,0,TPU,TPU,16,3,98005,274.0,2026-09-03T16:26:27Z,2
+1221367502,P1S-01,P1S-01,P1S,0.4,,,2026-09-04T09:01:58Z,3,failed_or_cancelled,1.0,job_164,,,,1,textured_plate,cloud_file,397.27,13319,1,0,TPU,TPU,9,4,51783,1711.0,2026-09-04T09:30:29Z,2
+1221422528,A1-01,A1-01,A1,0.4,,,2026-09-04T09:38:34Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,245.21,8027,1,0,PETG,PETG,9,4,35695,36124.0,2026-09-04T19:40:38Z,2
+1221453609,P1S-01,P1S-01,P1S,0.4,,,2026-09-04T09:58:17Z,3,failed_or_cancelled,1.0,job_166,,,,1,textured_plate,cloud_file,411.05,13782,1,0,TPU,TPU,9,4,53376,254.0,2026-09-04T10:02:31Z,2
+1221461095,P1S-01,P1S-01,P1S,0.4,,,2026-09-04T10:03:03Z,3,failed_or_cancelled,1.0,job_166,,,,1,textured_plate,cloud_file,411.05,13782,1,0,TPU,TPU,10,4,53376,11113.0,2026-09-04T13:08:16Z,2
+1221635221,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-04T11:39:49Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,1.81,59,1,0,PETG,PETG,11,4,1031,1176.0,2026-09-04T11:59:25Z,2
+1222304081,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-04T16:19:34Z,2,finished,0.0,job_052,,,,9,textured_plate,cloud_file,3.26,107,1,0,PETG,PETG,16,4,1588,1615.0,2026-09-04T16:46:29Z,2
+1222305325,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-04T16:20:03Z,2,finished,0.0,job_052,,,,9,textured_plate,cloud_file,3.26,107,1,0,PETG,PETG,16,4,1588,1592.0,2026-09-04T16:46:35Z,2
+1222307066,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-04T16:20:45Z,2,finished,0.0,job_052,,,,9,textured_plate,cloud_file,3.26,107,1,0,PETG,PETG,16,4,1588,1588.0,2026-09-04T16:47:13Z,2
+1222307936,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-04T16:21:06Z,2,finished,0.0,job_052,,,,9,textured_plate,cloud_file,3.26,107,1,0,PETG,PETG,16,4,1588,1667.0,2026-09-04T16:48:53Z,2
+1222472971,A1mini-01,A1mini-01,A1 mini,0.4,D011,D011,2026-09-04T17:29:21Z,2,finished,0.0,job_159,,,,1,textured_plate,cloud_file,133.75,4378,4,1,PETG,PETG,17,4,45145,41077.0,2026-09-05T04:53:58Z,2
+1229386561,A1-01,A1-01,A1,0.4,,,2026-09-07T06:51:05Z,2,finished,0.0,job_052,,,,1,textured_plate,cloud_file,193.29,6328,1,0,PETG,PETG,6,0,27547,21567.0,2026-09-07T12:50:32Z,2
+1229395666,P2S-01,P2S-01,P2S,0.4,,,2026-09-07T06:57:52Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,517.54,16942,1,0,PETG,PETG,6,0,47393,38965.0,2026-09-07T17:47:17Z,2
+1229419658,P1S-01,P1S-01,P1S,0.4,,,2026-09-07T07:15:32Z,2,finished,0.0,job_052,,,,7,textured_plate,cloud_file,245.24,8028,1,0,PETG,PETG,7,0,26533,22585.0,2026-09-07T13:31:57Z,2
+1229748306,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-07T11:06:20Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,129.59,4242,1,0,PETG,PETG,11,0,18191,0.0,2026-09-07T11:06:20Z,2
+1229926656,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-07T12:41:33Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,129.59,4242,1,0,PETG,PETG,12,0,18191,0.0,2026-09-07T12:41:33Z,2
+1230033056,A1-01,A1-01,A1,0.4,,,2026-09-07T13:27:41Z,2,finished,0.0,job_052,,,,6,textured_plate,cloud_file,347.41,11373,1,0,PETG,PETG,13,0,50344,50459.0,2026-09-08T03:28:40Z,2
+1230071370,P1S-01,P1S-01,P1S,0.4,,,2026-09-07T13:42:58Z,2,finished,0.0,job_052,,,,2,textured_plate,cloud_file,517.63,16945,1,0,PETG,PETG,13,0,47238,47943.0,2026-09-08T03:02:01Z,2
+1230138801,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-07T14:08:59Z,2,finished,0.0,job_167,,,,1,textured_plate,cloud_file,16.85,552,1,0,PETG,PETG,14,0,4153,4315.0,2026-09-07T15:20:54Z,2
+1230388974,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-07T15:37:08Z,2,finished,0.0,job_168,,,,1,textured_plate,cloud_file,4.15,136,1,0,PETG,PETG,15,0,1238,1116.0,2026-09-07T15:55:44Z,2
+1230531591,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-07T16:25:47Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,129.11,4227,1,0,PETG,PETG,16,0,18110,0.0,2026-09-07T16:25:47Z,2
+1230586856,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-07T16:44:42Z,2,finished,0.0,job_052,,,,5,textured_plate,cloud_file,347.43,11373,1,0,PETG,PETG,16,0,49631,49527.0,2026-09-08T06:30:09Z,2
+1232676264,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-08T11:03:56Z,2,finished,0.0,job_169,,,,1,textured_plate,cloud_file,0.28,9,1,0,PETG,PETG,11,1,549,650.0,2026-09-08T11:14:46Z,2
+1232744704,P2S-01,P2S-01,P2S,0.4,,,2026-09-08T11:39:56Z,2,finished,0.0,job_170,,,,1,textured_plate,cloud_file,132.12,4325,1,0,PETG,PETG,11,1,14216,14676.0,2026-09-08T15:44:32Z,2
+1232754615,P1S-01,P1S-01,P1S,0.4,,,2026-09-08T11:45:00Z,2,finished,0.0,job_171,,,,1,textured_plate,cloud_file,398.76,13369,1,0,TPU,TPU,11,1,51774,53121.0,2026-09-09T02:30:21Z,2
+1232789683,A1-01,A1-01,A1,0.4,,,2026-09-08T12:02:28Z,3,failed_or_cancelled,1.0,job_066,,,,3,textured_plate,cloud_file,113.67,3721,1,0,PETG,PETG,12,1,15314,8365.0,2026-09-08T14:21:53Z,2
+1232834552,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-08T12:24:20Z,3,failed_or_cancelled,1.0,job_066,,,,2,textured_plate,cloud_file,127.0,4158,1,0,PETG,PETG,12,1,16853,7022.0,2026-09-08T14:21:22Z,2
+1232938376,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-08T13:11:45Z,2,finished,0.0,job_172,,,,1,textured_plate,cloud_file,7.69,252,1,0,PETG,PETG,13,1,2408,2288.0,2026-09-08T13:49:53Z,2
+1233045536,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-08T13:57:53Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,129.11,4227,1,0,PETG,PETG,13,1,18144,0.0,2026-09-08T13:57:53Z,2
+1233074461,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-08T14:10:04Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,129.17,4229,1,0,PETG,PETG,14,1,18212,0.0,2026-09-08T14:10:04Z,2
+1233083693,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-08T14:13:52Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,129.17,4229,1,0,PETG,PETG,14,1,18209,18059.0,2026-09-08T19:14:51Z,2
+1233200230,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-08T15:01:24Z,2,finished,0.0,job_173,,,,1,textured_plate,cloud_file,15.63,512,1,0,PETG,PETG,15,1,3965,3991.0,2026-09-08T16:07:55Z,2
+1235219673,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-09T08:48:37Z,2,finished,0.0,job_174,,,,1,textured_plate,cloud_file,14.51,475,1,0,PETG,PETG,8,2,3553,3595.0,2026-09-09T09:48:32Z,2
+1235475093,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-09T11:22:42Z,2,finished,0.0,job_066,,,,1,textured_plate,cloud_file,61.18,2003,1,0,PETG,PETG,11,2,7597,6748.0,2026-09-09T13:15:10Z,2
+1235786114,A1-01,A1-01,A1,0.4,,,2026-09-09T13:43:04Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,143.32,4692,1,0,PETG,PETG,13,2,21382,21727.0,2026-09-09T19:45:11Z,2
+1236234867,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-09T16:40:59Z,3,failed_or_cancelled,1.0,job_174,,,,1,textured_plate,cloud_file,24.65,807,1,0,PETG,PETG,16,2,5611,23.0,2026-09-09T16:41:22Z,2
+1236236399,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-09T16:41:35Z,2,finished,0.0,job_174,,,,1,textured_plate,cloud_file,24.65,807,1,0,PETG,PETG,16,2,5611,5724.0,2026-09-09T18:16:59Z,2
+1236251017,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-09T16:47:19Z,2,finished,0.0,job_175,,,,3,textured_plate,cloud_file,40.36,1321,1,0,PETG,PETG,16,2,5308,60581.0,2026-09-10T09:37:00Z,2
+1236252356,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-09T16:47:51Z,2,finished,0.0,job_175,,,,1,textured_plate,cloud_file,27.28,893,1,0,PETG,PETG,16,2,4693,4634.0,2026-09-09T18:05:05Z,2
+1236253384,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-09T16:48:14Z,2,finished,0.0,job_175,,,,2,textured_plate,cloud_file,50.05,1639,1,0,PETG,PETG,16,2,7568,7556.0,2026-09-09T18:54:10Z,2
+1237962130,P2S-01,P2S-01,P2S,0.4,,,2026-09-10T08:19:06Z,2,finished,0.0,job_163,,,,2,textured_plate,cloud_file,222.1,7270,1,0,PETG,PETG,8,3,23555,24456.0,2026-09-10T15:06:42Z,2
+1238028760,P1S-01,P1S-01,P1S,0.4,,,2026-09-10T09:05:39Z,2,finished,0.0,job_163,,,,2,textured_plate,cloud_file,222.2,7273,1,0,PETG,PETG,9,3,23334,23808.0,2026-09-10T15:42:27Z,2
+1238320059,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-10T11:52:12Z,2,finished,0.0,job_176,,,,1,textured_plate,cloud_file,18.2,596,1,0,PETG,PETG,11,3,4074,4131.0,2026-09-10T13:01:03Z,2
+1238683023,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-10T14:29:25Z,2,finished,0.0,job_177,,,,1,textured_plate,cloud_file,33.15,1085,1,0,PETG,PETG,14,3,6208,6036.0,2026-09-10T16:10:01Z,2
+1241015125,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-11T11:06:48Z,3,failed_or_cancelled,1.0,job_178,,,,1,textured_plate,cloud_file,64.75,2120,1,0,PETG,PETG,11,4,9997,1703.0,2026-09-11T11:35:11Z,2
+1241067548,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-11T11:33:04Z,2,finished,0.0,job_179,,,,1,textured_plate,cloud_file,34.18,1119,1,0,PETG,PETG,11,4,5413,5387.0,2026-09-11T13:02:51Z,2
+1241075225,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-11T11:36:50Z,2,finished,0.0,job_180,,,,1,textured_plate,cloud_file,64.9,2125,1,0,PETG,PETG,11,4,10014,10038.0,2026-09-11T14:24:08Z,2
+1241094701,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-11T11:46:15Z,2,finished,0.0,job_176,,,,1,textured_plate,cloud_file,43.16,1413,1,0,PETG,PETG,11,4,8581,8790.0,2026-09-11T14:12:45Z,2
+1241451584,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-11T14:21:34Z,3,failed_or_cancelled,1.0,job_176,,,,2,textured_plate,cloud_file,13.12,429,1,0,PETG,PETG,14,4,3956,2779.0,2026-09-11T15:07:53Z,2
+1241560964,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-11T15:08:39Z,3,failed_or_cancelled,1.0,job_176,,,,2,textured_plate,cloud_file,13.12,429,1,0,PETG,PETG,15,4,3955,2553.0,2026-09-11T15:51:12Z,2
+1241623797,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-11T15:36:10Z,2,finished,0.0,job_176,,,,1,textured_plate,cloud_file,21.69,710,1,0,PETG,PETG,15,4,5011,5061.0,2026-09-11T17:00:31Z,2
+1241660966,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-11T15:52:32Z,2,finished,0.0,job_176,,,,2,textured_plate,cloud_file,13.28,434,1,0,PETG,PETG,15,4,3989,3655.0,2026-09-11T16:53:27Z,2
+1241720693,A1-01,A1-01,A1,0.4,,,2026-09-11T16:19:03Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,0.2,6,1,0,PETG,PETG,16,4,519,555.0,2026-09-11T16:28:18Z,2
+1241776235,A1-01,A1-01,A1,0.4,,,2026-09-11T16:43:53Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,0.55,18,1,0,PETG,PETG,16,4,516,568.0,2026-09-11T16:53:21Z,2
+1241819367,A1-01,A1-01,A1,0.4,,,2026-09-11T17:02:38Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,1.76,56,1,0,PETG,PETG,17,4,781,798.0,2026-09-11T17:15:56Z,2
+1247925151,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-13T19:33:52Z,2,finished,0.0,job_181,,,,1,textured_plate,cloud_file,28.89,946,1,0,PETG,PETG,19,6,5890,6071.0,2026-09-13T21:15:03Z,2
+1249428804,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T10:09:32Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,4.17,137,1,0,PETG,PETG,10,0,999,1096.0,2026-09-14T10:27:48Z,2
+1249447502,A1-01,A1-01,A1,0.4,,,2026-09-14T10:20:56Z,3,failed_or_cancelled,1.0,job_182,,,,1,textured_plate,cloud_file,98.88,3237,2,1,PETG,PETG,10,0,28421,1915.0,2026-09-14T10:52:51Z,2
+1249504513,A1-01,A1-01,A1,0.4,D012,D012,2026-09-14T10:54:04Z,2,finished,0.0,"0.2mm layer, 2 walls, 15% infill",0.2,2.0,15.0,1,textured_plate,cloud_file,48.0,1571,1,0,PETG,PETG,10,0,11020,10421.0,2026-09-14T13:47:45Z,2
+1249522303,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T11:04:09Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,4.16,136,1,0,PETG,PETG,11,0,996,1055.0,2026-09-14T11:21:44Z,2
+1249542872,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-14T11:15:10Z,3,failed_or_cancelled,1.0,job_183,,,,1,textured_plate,cloud_file,4.62,151,1,0,PETG,PETG,11,0,1265,0.0,2026-09-14T11:15:10Z,2
+1249550839,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-14T11:19:19Z,3,failed_or_cancelled,1.0,job_183,,,,1,textured_plate,cloud_file,4.62,151,1,0,PETG,PETG,11,0,1265,0.0,2026-09-14T11:19:19Z,2
+1249558333,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-14T11:23:14Z,3,failed_or_cancelled,1.0,job_183,,,,1,textured_plate,cloud_file,4.62,151,1,0,PETG,PETG,11,0,1265,0.0,2026-09-14T11:23:14Z,2
+1249563209,P1S-01,P1S-01,P1S,0.4,,,2026-09-14T11:25:44Z,2,finished,0.0,job_183,,,,1,textured_plate,cloud_file,4.64,152,1,0,PETG,PETG,11,0,1124,1074.0,2026-09-14T11:43:38Z,2
+1249575441,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T11:31:56Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,3.94,129,1,0,PETG,PETG,11,0,972,924.0,2026-09-14T11:47:20Z,2
+1249622255,P1S-01,P1S-01,P1S,0.4,,,2026-09-14T11:54:55Z,2,finished,0.0,job_184,,,,1,textured_plate,cloud_file,4.8,157,1,0,PETG,PETG,11,0,1154,1054.0,2026-09-14T12:12:29Z,2
+1249738266,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T12:48:50Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,4.61,151,1,0,PETG,PETG,12,0,1099,1157.0,2026-09-14T13:08:07Z,2
+1249874552,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T13:47:26Z,2,finished,0.0,job_185,,,,1,textured_plate,cloud_file,9.18,301,1,0,PETG,PETG,13,0,1811,3719.0,2026-09-14T14:49:25Z,2
+1249938636,A1-01,A1-01,A1,0.4,D012,D012,2026-09-14T14:13:35Z,2,finished,0.0,"0.2mm layer, 2 walls, 15% infill",0.2,2.0,15.0,1,textured_plate,cloud_file,66.9,2107,1,0,PLA,PLA,14,0,11329,10776.0,2026-09-14T17:13:11Z,2
+1250111805,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T15:21:18Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,7.33,240,1,0,PETG,PETG,15,0,1786,263.0,2026-09-14T15:25:41Z,2
+1250140930,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-14T15:32:27Z,2,finished,0.0,job_186,,,,1,textured_plate,cloud_file,23.4,766,1,0,PETG,PETG,15,0,3729,3817.0,2026-09-14T16:36:04Z,2
+1250188878,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T15:50:57Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,7.33,240,1,0,PETG,PETG,15,0,1786,1759.0,2026-09-14T16:20:16Z,2
+1250224169,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-14T16:04:34Z,2,finished,0.0,job_187,,,,1,textured_plate,cloud_file,12.33,404,1,0,PETG,PETG,16,0,2133,2198.0,2026-09-14T16:41:12Z,2
+1250290722,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-14T16:30:13Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,7.36,241,1,0,PETG,PETG,16,0,1814,1696.0,2026-09-14T16:58:29Z,2
+1250330521,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-14T16:45:32Z,2,finished,0.0,job_185,,,,1,textured_plate,cloud_file,9.15,299,1,0,PETG,PETG,16,0,1804,1722.0,2026-09-14T17:14:14Z,2
+1251963459,P1S-01,P1S-01,P1S,0.4,,,2026-09-15T06:52:44Z,2,finished,0.0,job_188,,,,1,textured_plate,cloud_file,6.5,213,1,0,PETG,PETG,6,1,2135,2079.0,2026-09-15T07:27:23Z,2
+1252011970,P1S-01,P1S-01,P1S,0.4,,,2026-09-15T07:28:00Z,2,finished,0.0,job_189,,,,1,textured_plate,cloud_file,7.09,231,1,0,PETG,PETG,7,1,1587,1513.0,2026-09-15T07:53:13Z,2
+1252047797,P1S-01,P1S-01,P1S,0.4,,,2026-09-15T07:54:14Z,2,finished,0.0,job_189,,,,1,textured_plate,cloud_file,7.09,231,1,0,PETG,PETG,7,1,1587,1510.0,2026-09-15T08:19:24Z,2
+1252129376,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-15T08:53:09Z,3,failed_or_cancelled,1.0,job_186,,,,1,textured_plate,cloud_file,21.66,709,1,0,PETG,PETG,8,1,3511,0.0,2026-09-15T08:53:09Z,2
+1252136598,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-15T08:58:13Z,3,failed_or_cancelled,1.0,job_186,,,,1,textured_plate,cloud_file,21.66,709,1,0,PETG,PETG,8,1,3511,0.0,2026-09-15T08:58:13Z,2
+1252170485,P1S-01,P1S-01,P1S,0.4,,,2026-09-15T09:21:20Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,9.26,303,1,0,PETG,PETG,9,1,3623,3589.0,2026-09-15T10:21:09Z,2
+1252174203,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-15T09:23:46Z,3,failed_or_cancelled,1.0,job_186,,,,1,textured_plate,cloud_file,21.66,709,1,0,PETG,PETG,9,1,3511,3415.0,2026-09-15T10:20:41Z,2
+1252261277,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-15T10:19:00Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,8.69,285,1,0,PETG,PETG,10,1,1957,2021.0,2026-09-15T10:52:41Z,2
+1252402877,A1-01,A1-01,A1,0.4,,,2026-09-15T11:35:16Z,2,finished,0.0,job_103,,,,1,textured_plate,cloud_file,30.87,1011,1,0,PETG,PETG,11,1,5059,5144.0,2026-09-15T13:01:00Z,2
+1252429385,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-15T11:48:16Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,9.88,324,1,0,PETG,PETG,11,1,2084,2093.0,2026-09-15T12:23:09Z,2
+1253065704,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-15T16:14:16Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,13.63,446,1,0,PETG,PETG,16,1,4082,3989.0,2026-09-15T17:20:45Z,2
+1254757891,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-16T06:52:57Z,2,finished,0.0,job_190,,,,1,textured_plate,cloud_file,18.94,620,1,0,PETG,PETG,6,2,5406,4979.0,2026-09-16T08:15:56Z,2
+1254937257,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-16T09:00:28Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,13.75,450,1,0,PETG,PETG,9,2,3507,3640.0,2026-09-16T10:01:08Z,2
+1254941815,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-16T09:03:34Z,2,finished,0.0,job_191,,,,1,textured_plate,cloud_file,46.87,1559,1,0,PETG,PETG,9,2,8334,8607.0,2026-09-16T11:27:01Z,2
+1254960219,P2S-01,P2S-01,P2S,0.4,,,2026-09-16T09:16:02Z,2,finished,0.0,job_192,,,,1,textured_plate,cloud_file,20.23,662,1,0,PETG,PETG,9,2,3425,3592.0,2026-09-16T10:15:54Z,2
+1254964036,P1S-01,P1S-01,P1S,0.4,,,2026-09-16T09:18:36Z,2,finished,0.0,job_192,,,,2,textured_plate,cloud_file,17.85,584,1,0,PETG,PETG,9,2,2739,2885.0,2026-09-16T10:06:41Z,2
+1254980373,A1-01,A1-01,A1,0.4,,,2026-09-16T09:29:17Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,64.21,2102,2,1,PETG,PETG,9,2,17408,8428.0,2026-09-16T11:49:45Z,2
+1255073220,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-16T10:25:51Z,3,failed_or_cancelled,1.0,job_193,,,,1,textured_plate,cloud_file,13.97,457,1,0,PETG,PETG,10,2,3641,36.0,2026-09-16T10:26:27Z,2
+1255078869,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-16T10:29:11Z,2,finished,0.0,job_193,,,,1,textured_plate,cloud_file,13.67,447,1,0,PETG,PETG,10,2,3589,3626.0,2026-09-16T11:29:37Z,2
+1255104770,P2S-01,P2S-01,P2S,0.4,,,2026-09-16T10:43:36Z,2,finished,0.0,job_194,,,,1,textured_plate,cloud_file,20.16,660,1,0,PETG,PETG,10,2,3433,2683.0,2026-09-16T11:28:19Z,2
+1255124102,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-16T10:54:08Z,2,finished,0.0,job_194,,,,1,textured_plate,cloud_file,1.31,43,1,0,PETG,PETG,10,2,859,916.0,2026-09-16T11:09:24Z,2
+1255292240,A1-01,A1-01,A1,0.4,,,2026-09-16T12:16:03Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,17.94,587,1,0,PETG,PETG,12,2,4319,4003.0,2026-09-16T13:22:46Z,2
+1255340665,P2S-01,P2S-01,P2S,0.4,,,2026-09-16T12:37:32Z,2,finished,0.0,job_194,,,,1,textured_plate,cloud_file,415.66,13607,1,0,PETG,PETG,12,2,73765,78103.0,2026-09-17T10:19:15Z,2
+1255402596,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-16T13:04:23Z,2,finished,0.0,job_195,,,,1,textured_plate,cloud_file,85.31,2793,1,0,PETG,PETG,13,2,18431,19122.0,2026-09-16T18:23:05Z,2
+1255460833,P1S-01,P1S-01,P1S,0.8,,,2026-09-16T13:28:40Z,2,finished,0.0,job_196,,,,1,textured_plate,cloud_file,46.06,1544,1,0,TPU,TPU,13,2,8148,8188.0,2026-09-16T15:45:08Z,2
+1255468367,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-16T13:31:44Z,3,failed_or_cancelled,1.0,job_197,,,,1,textured_plate,cloud_file,12.46,408,1,0,PETG,PETG,13,2,2305,1649.0,2026-09-16T13:59:13Z,2
+1255545857,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-16T14:03:07Z,2,finished,0.0,job_197,,,,1,textured_plate,cloud_file,24.84,813,1,0,PETG,PETG,14,2,4173,4018.0,2026-09-16T15:10:05Z,2
+1257810329,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-17T09:24:00Z,2,finished,0.0,job_195,,,,1,textured_plate,cloud_file,14.24,466,1,0,PETG,PETG,9,3,2868,2909.0,2026-09-17T10:12:29Z,2
+1258190501,A1-01,A1-01,A1,0.4,,,2026-09-17T12:42:38Z,2,finished,0.0,job_198,,,,1,textured_plate,cloud_file,33.16,1086,1,0,PETG,PETG,12,3,5565,5669.0,2026-09-17T14:17:07Z,2
+1258265115,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-09-17T13:14:38Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,111.99,3665,1,0,PETG,PETG,13,3,21730,74.0,2026-09-17T13:15:52Z,2
+1258557026,A1mini-01,A1mini-01,A1 mini,0.4,,,2026-09-17T15:10:04Z,2,finished,0.0,job_195,,,,1,textured_plate,cloud_file,12.22,400,1,0,PETG,PETG,15,3,2616,2634.0,2026-09-17T15:53:58Z,2
+1258647986,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-09-17T15:44:32Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,56.03,1834,1,0,PETG,PETG,15,3,11681,1.0,2026-09-17T15:44:33Z,2
+1258652884,A1-01,A1-01,A1,0.4,,,2026-09-17T15:46:21Z,3,failed_or_cancelled,1.0,(Unsaved),,,,1,textured_plate,cloud_file,1.18,39,1,0,PETG,PETG,15,3,1256,122.0,2026-09-17T15:48:23Z,2
+1258659018,A1-01,A1-01,A1,0.4,,,2026-09-17T15:48:40Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,0.63,21,1,0,PETG,PETG,15,3,939,844.0,2026-09-17T16:02:44Z,2
+1258661016,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-09-17T15:49:25Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,56.03,1834,1,0,PETG,PETG,15,3,11681,9834.0,2026-09-17T18:33:19Z,2
+1260805792,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-18T10:50:01Z,2,finished,0.0,job_199,,,,1,textured_plate,cloud_file,1.77,57,1,0,PETG,PETG,10,4,783,756.0,2026-09-18T11:02:37Z,2
+1260855463,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-18T11:15:34Z,2,finished,0.0,job_200,,,,1,textured_plate,cloud_file,0.71,23,1,0,PETG,PETG,11,4,601,471.0,2026-09-18T11:23:25Z,2
+1261007203,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-18T12:25:46Z,2,finished,0.0,job_201,,,,1,textured_plate,cloud_file,8.58,281,1,0,PETG,PETG,12,4,2260,2250.0,2026-09-18T13:03:16Z,2
+1261116984,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-18T13:12:00Z,2,finished,0.0,job_200,,,,1,textured_plate,cloud_file,0.49,16,1,0,PETG,PETG,13,4,581,572.0,2026-09-18T13:21:32Z,2
+1261292737,A1-01,A1-01,A1,0.4,,,2026-09-18T14:21:34Z,2,finished,0.0,job_202,,,,1,textured_plate,cloud_file,28.83,944,1,0,PETG,PETG,14,4,4940,5193.0,2026-09-18T15:48:07Z,2
+1261336963,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-18T14:38:36Z,2,finished,0.0,job_203,,,,1,textured_plate,cloud_file,2.36,77,1,0,PETG,PETG,14,4,913,880.0,2026-09-18T14:53:16Z,2
+1261476910,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-18T15:32:10Z,2,finished,0.0,job_204,,,,1,textured_plate,cloud_file,4.46,146,1,0,PETG,PETG,15,4,2040,1919.0,2026-09-18T16:04:09Z,2
+1261616643,A1mini-02,A1mini-02,A1 mini,0.4,D013,D013,2026-09-18T16:26:25Z,2,finished,0.0,job_205,0.2,2.0,10.0,1,textured_plate,cloud_file,8.58,281,1,0,PETG,PETG,16,4,2385,2312.0,2026-09-18T17:04:57Z,2
+1269364449,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-21T09:05:05Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,3.29,108,1,0,PETG,PETG,9,0,1708,1603.0,2026-09-21T09:31:48Z,2
+1269458324,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-21T10:05:19Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,7.71,252,1,0,PETG,PETG,10,0,2272,2219.0,2026-09-21T10:42:18Z,2
+1269526953,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-21T10:45:53Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,2.76,90,1,0,PETG,PETG,10,0,953,755.0,2026-09-21T10:58:28Z,2
+1269635817,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-21T11:42:52Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,3.85,126,1,0,PETG,PETG,11,0,1993,1866.0,2026-09-21T12:13:58Z,2
+1269832441,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-21T13:11:16Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,0.81,26,1,0,PETG,PETG,13,0,687,674.0,2026-09-21T13:22:30Z,2
+1270043837,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-21T14:35:12Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,2.82,92,1,0,PETG,PETG,14,0,979,968.0,2026-09-21T14:51:20Z,2
+1272196739,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T08:18:50Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,3.87,127,1,0,PETG,PETG,8,1,1989,1895.0,2026-09-22T08:50:25Z,2
+1272247813,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T08:54:14Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,0.82,27,1,0,PETG,PETG,8,1,680,504.0,2026-09-22T09:02:38Z,2
+1272385207,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-22T10:20:49Z,2,finished,0.0,job_207,,,,1,textured_plate,cloud_file,1.8,59,1,0,PETG,PETG,10,1,881,856.0,2026-09-22T10:35:05Z,2
+1272419749,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T10:40:28Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,1.5,49,1,0,PETG,PETG,10,1,884,667.0,2026-09-22T10:51:35Z,2
+1272499043,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T11:22:18Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,2.75,90,1,0,PETG,PETG,11,1,1119,1029.0,2026-09-22T11:39:27Z,2
+1272586832,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T12:04:19Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,4.12,135,1,0,PETG,PETG,12,1,2178,2013.0,2026-09-22T12:37:52Z,2
+1272689221,A1mini-06,A1mini-06,A1 mini,0.4,D001,D001,2026-09-22T12:49:47Z,2,finished,0.0,job_208,0.16,3.0,15.0,1,textured_plate,cloud_file,35.16,1151,1,0,PETG,PETG,12,1,11308,16464.0,2026-09-22T17:24:11Z,2
+1272704641,P2S-01,P2S-01,P2S,0.4,D014,D014,2026-09-22T12:56:29Z,3,failed_or_cancelled,1.0,job_206,,,,1,textured_plate,cloud_file,14.49,475,1,0,PETG,PETG,12,1,3587,385.0,2026-09-22T13:02:54Z,2
+1272724217,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T13:04:52Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,4.97,163,1,0,PETG,PETG,13,1,2368,2194.0,2026-09-22T13:41:26Z,2
+1272735731,A1mini-02,A1mini-02,A1 mini,0.4,D014,D014,2026-09-22T13:09:44Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,5.17,169,1,0,PETG,PETG,13,1,2282,2199.0,2026-09-22T13:46:23Z,2
+1273055356,A1mini-02,A1mini-02,A1 mini,0.4,D014,D014,2026-09-22T15:15:20Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,4.23,139,1,0,PETG,PETG,15,1,2238,2102.0,2026-09-22T15:50:22Z,2
+1273058521,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T15:16:34Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,4.92,161,1,0,PETG,PETG,15,1,1871,1774.0,2026-09-22T15:46:08Z,2
+1273216681,A1mini-02,A1mini-02,A1 mini,0.4,D014,D014,2026-09-22T16:16:23Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,4.92,161,1,0,PETG,PETG,16,1,1871,1713.0,2026-09-22T16:44:56Z,2
+1273222161,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T16:18:27Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,5.87,192,1,0,PETG,PETG,16,1,2558,2396.0,2026-09-22T16:58:23Z,2
+1273262195,P1S-01,P1S-01,P1S,0.8,,,2026-09-22T16:33:39Z,3,failed_or_cancelled,1.0,job_209,,,,1,textured_plate,cloud_file,24.51,822,1,0,TPU,TPU,16,1,6640,0.0,2026-09-22T16:33:39Z,2
+1273270702,P1S-01,P1S-01,P1S,0.8,,,2026-09-22T16:36:52Z,2,finished,0.0,job_209,,,,1,textured_plate,cloud_file,24.51,822,1,0,TPU,TPU,16,1,6640,6541.0,2026-09-22T18:25:53Z,2
+1273365537,A1mini-07,A1mini-07,A1 mini,0.4,D014,D014,2026-09-22T17:12:45Z,2,finished,0.0,job_206,,,,1,textured_plate,cloud_file,5.81,190,1,0,PETG,PETG,17,1,2555,2248.0,2026-09-22T17:50:13Z,2
+1275009255,A1mini-06,A1mini-06,A1 mini,0.4,,,2026-09-23T07:23:59Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,9.89,324,1,0,PETG,PETG,7,2,2617,2805.0,2026-09-23T08:10:44Z,2
+1275273168,P1S-01,P1S-01,P1S,0.8,,,2026-09-23T10:17:01Z,3,failed_or_cancelled,1.0,job_209,,,,1,textured_plate,cloud_file,26.92,902,1,0,TPU,TPU,10,2,7262,0.0,2026-09-23T10:17:01Z,2
+1275280520,P1S-01,P1S-01,P1S,0.8,,,2026-09-23T10:21:17Z,2,finished,0.0,job_209,,,,1,textured_plate,cloud_file,26.92,902,1,0,TPU,TPU,10,2,7262,7279.0,2026-09-23T12:22:36Z,2
+1275668243,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-23T13:21:27Z,3,failed_or_cancelled,1.0,job_210,,,,1,textured_plate,cloud_file,135.47,4470,1,0,PLA,PLA,13,2,8531,55.0,2026-09-23T13:22:22Z,2
+1275682477,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-23T13:27:12Z,2,finished,0.0,job_210,,,,1,textured_plate,cloud_file,132.37,4333,1,0,PETG,PETG,13,2,15568,8865.0,2026-09-23T15:54:57Z,2
+1275973390,P1S-01,P1S-01,P1S,0.8,,,2026-09-23T15:18:49Z,3,failed_or_cancelled,1.0,job_209,,,,1,textured_plate,cloud_file,33.07,1109,1,0,TPU,TPU,15,2,4356,2961.0,2026-09-23T16:08:10Z,2
+1276086455,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-23T16:01:11Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,4.87,160,1,0,PETG,PETG,16,2,2445,2309.0,2026-09-23T16:39:40Z,2
+1276614485,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-23T19:24:54Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,9.48,310,1,0,PETG,PETG,19,2,2621,3774.0,2026-09-23T20:27:48Z,2
+1277936162,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-24T07:40:13Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,5.68,186,1,0,PETG,PETG,7,3,2538,2416.0,2026-09-24T08:20:29Z,2
+1278009389,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-24T08:31:42Z,2,finished,0.0,job_211,,,,3,textured_plate,cloud_file,236.12,7853,1,0,PETG,PETG,8,3,29011,30804.0,2026-09-24T17:05:06Z,2
+1278358738,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-24T11:51:42Z,3,failed_or_cancelled,1.0,job_212,,,,1,textured_plate,cloud_file,5.82,190,1,0,PETG,PETG,11,3,2073,5901.0,2026-09-24T13:30:03Z,2
+1278455709,P1S-01,P1S-01,P1S,0.8,,,2026-09-24T12:34:44Z,2,finished,0.0,job_213,,,,1,textured_plate,cloud_file,45.77,1535,1,0,TPU,TPU,12,3,8191,8245.0,2026-09-24T14:52:09Z,2
+1278698825,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-24T14:12:16Z,2,finished,0.0,job_212,,,,1,textured_plate,cloud_file,5.82,190,1,0,PETG,PETG,14,3,2073,1883.0,2026-09-24T14:43:39Z,2
+1280928422,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-25T08:45:04Z,2,finished,0.0,job_214,,,,2,textured_plate,cloud_file,227.1,7553,1,0,PETG,PETG,8,4,28256,29826.0,2026-09-25T17:02:10Z,2
+1280967005,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-25T09:10:29Z,2,finished,0.0,job_215,,,,1,textured_plate,cloud_file,11.58,379,1,0,PETG,PETG,9,4,3322,3447.0,2026-09-25T10:07:56Z,2
+1281015363,P1S-01,P1S-01,P1S,0.8,,,2026-09-25T09:40:54Z,2,finished,0.0,job_213,,,,1,textured_plate,cloud_file,493.92,16560,1,0,TPU,TPU,9,4,86074,86788.0,2026-09-26T09:47:22Z,2
+1281283130,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-25T12:01:30Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,9.2,301,1,0,PETG,PETG,12,4,2289,2366.0,2026-09-25T12:40:56Z,2
+1281288003,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-25T12:03:41Z,3,failed_or_cancelled,1.0,job_213,,,,1,textured_plate,cloud_file,21.22,695,1,0,PETG,PETG,12,4,3678,3505.0,2026-09-25T13:02:06Z,2
+1281741985,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-25T15:06:53Z,2,finished,0.0,job_216,,,,1,textured_plate,cloud_file,57.06,1868,1,0,PETG,PETG,15,4,9901,10090.0,2026-09-25T17:55:03Z,2
+1281839141,P2S-01,P2S-01,P2S,0.4,,,2026-09-25T15:43:40Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,55.97,1832,2,1,PETG,PETG,15,4,8186,8407.0,2026-09-25T18:03:47Z,2
+1282140515,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-25T17:40:39Z,2,finished,0.0,job_217,,,,1,textured_plate,cloud_file,10.55,345,1,0,PETG,PETG,17,4,2409,2430.0,2026-09-25T18:21:09Z,2
+1283990650,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-26T10:56:22Z,2,finished,0.0,job_218,,,,1,textured_plate,cloud_file,20.75,679,1,0,PETG,PETG,10,5,3835,3883.0,2026-09-26T12:01:05Z,2
+1284127806,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-26T12:04:21Z,2,finished,0.0,job_207,,,,1,textured_plate,cloud_file,2.11,69,1,0,PETG,PETG,12,5,839,621.0,2026-09-26T12:14:42Z,2
+1289584754,P2S-01,P2S-01,P2S,0.4,,,2026-09-28T07:33:50Z,2,finished,0.0,job_219,,,,1,textured_plate,cloud_file,20.3,665,1,0,PETG,PETG,7,0,6365,6604.0,2026-09-28T09:23:54Z,2
+1289694078,A1mini-05,A1mini-05,A1 mini,0.4,,,2026-09-28T08:50:07Z,2,finished,0.0,job_220,,,,1,textured_plate,cloud_file,5.87,192,1,0,PETG,PETG,8,0,1269,1284.0,2026-09-28T09:11:31Z,2
+1289697080,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-28T08:52:07Z,2,finished,0.0,job_212,,,,1,textured_plate,cloud_file,5.58,183,1,0,PETG,PETG,8,0,2102,2078.0,2026-09-28T09:26:45Z,2
+1289755542,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-28T09:30:22Z,2,finished,0.0,job_221,,,,1,textured_plate,cloud_file,3.27,107,1,0,PETG,PETG,9,0,1755,1540.0,2026-09-28T09:56:02Z,2
+1289804458,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-28T10:00:40Z,2,finished,0.0,job_222,,,,1,textured_plate,cloud_file,2.64,86,1,0,PETG,PETG,10,0,1326,1074.0,2026-09-28T10:18:34Z,2
+1289858211,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-28T10:32:11Z,2,finished,0.0,job_019,,,,1,textured_plate,cloud_file,7.66,250,1,0,PETG,PETG,10,0,3892,3486.0,2026-09-28T11:30:17Z,2
+1289869580,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-28T10:38:38Z,2,finished,0.0,job_223,,,,1,textured_plate,cloud_file,2.74,90,1,0,PETG,PETG,10,0,1325,1264.0,2026-09-28T10:59:42Z,2
+1289918207,A1mini-07,A1mini-07,A1 mini,0.4,,,2026-09-28T11:05:00Z,2,finished,0.0,job_222,,,,1,textured_plate,cloud_file,2.73,89,1,0,PETG,PETG,11,0,1322,1089.0,2026-09-28T11:23:09Z,2
+1289941037,P2S-01,P2S-01,P2S,0.4,,,2026-09-28T11:16:49Z,2,finished,0.0,job_224,,,,1,textured_plate,cloud_file,20.27,664,1,0,PETG,PETG,11,0,6348,6555.0,2026-09-28T13:06:04Z,2
+1290048113,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-28T12:08:09Z,2,finished,0.0,job_225,,,,1,textured_plate,cloud_file,3.28,107,1,0,PETG,PETG,12,0,1071,1111.0,2026-09-28T12:26:40Z,2
+1290116767,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-28T12:38:54Z,2,finished,0.0,job_225,,,,1,textured_plate,cloud_file,3.24,106,1,0,PETG,PETG,12,0,1064,921.0,2026-09-28T12:54:15Z,2
+1290121651,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-28T12:41:02Z,2,finished,0.0,job_226,,,,1,textured_plate,cloud_file,12.95,424,1,0,PETG,PETG,12,0,4210,3950.0,2026-09-28T13:46:52Z,2
+1290173815,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-28T13:03:26Z,2,finished,0.0,job_225,,,,1,textured_plate,cloud_file,3.24,106,1,0,PETG,PETG,13,0,1063,968.0,2026-09-28T13:19:34Z,2
+1290367634,A1mini-02,A1mini-02,A1 mini,0.4,,,2026-09-28T14:21:14Z,4,printing,,job_227,,,,1,textured_plate,cloud_file,103.09,3375,1,0,PETG,PETG,14,0,20824,30.0,2026-09-28T14:21:44Z,2
+1290420236,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-28T14:41:06Z,3,failed_or_cancelled,1.0,job_225,,,,1,textured_plate,cloud_file,21.67,709,1,0,PETG,PETG,14,0,4692,203.0,2026-09-28T14:44:29Z,2
+1290445880,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-28T14:50:40Z,2,finished,0.0,job_228,,,,1,textured_plate,cloud_file,1.94,64,1,0,PETG,PETG,14,0,751,696.0,2026-09-28T15:02:16Z,2
+1290514988,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-28T15:16:23Z,2,finished,0.0,job_229,,,,1,textured_plate,cloud_file,1.02,33,1,0,PETG,PETG,15,0,571,430.0,2026-09-28T15:23:33Z,2
+1290550386,A1mini-03,A1mini-03,A1 mini,0.4,,,2026-09-28T15:29:37Z,2,finished,0.0,job_225,,,,1,textured_plate,cloud_file,21.68,710,1,0,PETG,PETG,15,0,4678,4266.0,2026-09-28T16:40:43Z,2
+1290673598,A1mini-04,A1mini-04,A1 mini,0.4,,,2026-09-28T16:15:17Z,2,finished,0.0,(Unsaved),,,,1,textured_plate,cloud_file,11.86,388,1,0,PETG,PETG,16,0,2820,2910.0,2026-09-28T17:03:47Z,2

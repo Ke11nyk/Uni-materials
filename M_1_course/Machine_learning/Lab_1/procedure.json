@@ -1,0 +1,49 @@
+{
+  "ціль": "y=1, якщо завдання завершилось failed_or_cancelled; прогноз перед стартом",
+  "поділ": {
+    "train": "< 2026-08-28",
+    "dev": "2026-08-28 … 2026-09-14",
+    "test": ">= 2026-09-14"
+  },
+  "категоріальні_ознаки": [
+    "device_model",
+    "primary_filament"
+  ],
+  "числові_ознаки": [
+    "log_w",
+    "nozzle_mm",
+    "n_filaments",
+    "multicolor",
+    "plate_index",
+    "start_hour",
+    "has_design",
+    "pr_fail_rate",
+    "pr_prev_failed",
+    "log_gap_h",
+    "pj_n_prev",
+    "pj_fails_prev",
+    "pj_prev_failed"
+  ],
+  "перетворення": "OneHotEncoder + StandardScaler, fit тільки на train",
+  "модель": "LogisticRegression",
+  "C": 0.003,
+  "class_weight": "balanced",
+  "обрано_в_ітерації": "E5",
+  "політика_порогу": "мінімум вартості на dev при FN:FP = 10:1",
+  "поріг": 0.46,
+  "метрики_test": [
+    "PR-AUC",
+    "ROC-AUC",
+    "recall",
+    "precision",
+    "F1",
+    "матриця помилок",
+    "вартість"
+  ],
+  "seed": 42,
+  "версії": {
+    "sklearn": "1.8.0",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6"
+  }
+}
