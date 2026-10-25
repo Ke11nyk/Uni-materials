@@ -1,0 +1,292 @@
+{
+  "model": "logreg",
+  "level": "classical",
+  "variant": "raw",
+  "seed": 42,
+  "hyperparams": {
+    "max_features": 100000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "cv_folds": 5,
+    "C": 100.0
+  },
+  "val_f1_by_C": {
+    "0.1": 0.91432,
+    "1.0": 0.9537,
+    "10.0": 0.96664,
+    "100.0": 0.96927
+  },
+  "test": {
+    "accuracy": 0.97265,
+    "precision": 0.96833,
+    "recall": 0.97085,
+    "f1": 0.96959,
+    "f1_macro": 0.97237,
+    "confusion_matrix": [
+      [
+        5043,
+        134
+      ],
+      [
+        123,
+        4097
+      ]
+    ],
+    "roc_auc": 0.99636,
+    "pr_auc": 0.99555
+  },
+  "cv": {
+    "folds": 5,
+    "f1": [
+      0.96654,
+      0.96733,
+      0.96703,
+      0.96848,
+      0.96953
+    ],
+    "f1_mean": 0.96778,
+    "f1_std": 0.00108
+  },
+  "n_train": 43852,
+  "resources": {
+    "tuning_seconds": 265.09,
+    "train": {
+      "seconds": 52.664,
+      "peak_ram_mb": 3403.1,
+      "peak_vram_alloc_mb": 0.0,
+      "peak_vram_reserved_mb": 0.0
+    },
+    "inference": {
+      "seconds": 5.948,
+      "peak_ram_mb": 2213.9,
+      "peak_vram_alloc_mb": 0.0,
+      "peak_vram_reserved_mb": 0.0,
+      "ms_per_sample": 0.633
+    }
+  },
+  "complexity": {
+    "n_params": 100001,
+    "n_features": 100000,
+    "model_size_mb": 4.19,
+    "needs_gpu": false
+  },
+  "device": {
+    "cpu_count": 12,
+    "ram_total_gb": 15.3,
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0
+  },
+  "top_features": {
+    "fake": [
+      [
+        "via",
+        57.234
+      ],
+      [
+        "read more",
+        28.792
+      ],
+      [
+        "video",
+        27.73
+      ],
+      [
+        "featured image",
+        24.898
+      ],
+      [
+        "image",
+        22.86
+      ],
+      [
+        "featured",
+        21.126
+      ],
+      [
+        "twitter com",
+        20.346
+      ],
+      [
+        "2016",
+        19.84
+      ],
+      [
+        "image via",
+        19.234
+      ],
+      [
+        "via breitbart",
+        18.41
+      ],
+      [
+        "october",
+        17.508
+      ],
+      [
+        "hillary",
+        16.787
+      ],
+      [
+        "com",
+        16.351
+      ],
+      [
+        "getty",
+        16.241
+      ],
+      [
+        "the us",
+        16.095
+      ],
+      [
+        "breaking",
+        15.615
+      ],
+      [
+        "getty images",
+        14.666
+      ],
+      [
+        "november",
+        14.302
+      ],
+      [
+        "read",
+        14.081
+      ],
+      [
+        "photo",
+        13.231
+      ],
+      [
+        "for entire",
+        13.03
+      ],
+      [
+        "co",
+        12.921
+      ],
+      [
+        "entire story",
+        12.546
+      ],
+      [
+        "us",
+        12.492
+      ],
+      [
+        "november 2016",
+        12.056
+      ]
+    ],
+    "real": [
+      [
+        "reuters",
+        -65.294
+      ],
+      [
+        "breitbart",
+        -47.176
+      ],
+      [
+        "said",
+        -23.958
+      ],
+      [
+        "washington reuters",
+        -21.411
+      ],
+      [
+        "on twitter",
+        -20.83
+      ],
+      [
+        "follow",
+        -19.15
+      ],
+      [
+        "president donald",
+        -17.73
+      ],
+      [
+        "york times",
+        -17.565
+      ],
+      [
+        "said on",
+        -16.14
+      ],
+      [
+        "reuters the",
+        -15.372
+      ],
+      [
+        "twitter",
+        -15.023
+      ],
+      [
+        "2017",
+        -14.36
+      ],
+      [
+        "the new",
+        -13.262
+      ],
+      [
+        "more here",
+        -12.382
+      ],
+      [
+        "on thursday",
+        -11.886
+      ],
+      [
+        "new york",
+        -11.706
+      ],
+      [
+        "its",
+        -11.265
+      ],
+      [
+        "york",
+        -11.14
+      ],
+      [
+        "on tuesday",
+        -11.03
+      ],
+      [
+        "on monday",
+        -10.931
+      ],
+      [
+        "he said",
+        -10.762
+      ],
+      [
+        "thursday",
+        -10.586
+      ],
+      [
+        "on friday",
+        -10.377
+      ],
+      [
+        "said in",
+        -10.292
+      ],
+      [
+        "an",
+        -10.257
+      ]
+    ]
+  }
+}

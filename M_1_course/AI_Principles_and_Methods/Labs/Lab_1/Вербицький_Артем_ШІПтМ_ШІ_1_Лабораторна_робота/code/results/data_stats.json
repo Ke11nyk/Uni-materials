@@ -1,0 +1,53 @@
+{
+  "raw_rows": 72134,
+  "raw_label_counts": {
+    "1": 37106,
+    "0": 35028
+  },
+  "raw_missing": {
+    "title": 558,
+    "text": 39
+  },
+  "reuters_share_by_label": {
+    "0": 0.6072,
+    "1": 0.0005
+  },
+  "fake_label_consistent": true,
+  "dropped_short": 965,
+  "dropped_conflicting_label_dups": 3,
+  "dropped_duplicates": 8520,
+  "duplicates_by_class": {
+    "fake": 8013,
+    "real": 507
+  },
+  "final_rows": 62646,
+  "split_sizes": {
+    "train": 43852,
+    "test": 9397,
+    "val": 9397
+  },
+  "fake_share_by_split": {
+    "test": 0.4491,
+    "train": 0.4491,
+    "val": 0.4491
+  },
+  "words_clean": {
+    "count": 62646.0,
+    "mean": 556.2,
+    "std": 611.5,
+    "min": 11.0,
+    "50%": 411.0,
+    "90%": 1117.0,
+    "99%": 2693.7,
+    "max": 24231.0
+  },
+  "mean_words_by_class": {
+    "real": 586.7,
+    "fake": 518.8
+  },
+  "reuters_in_raw_after_dedup": {
+    "real": 0.613,
+    "fake": 0.0174
+  },
+  "reuters_in_clean_after_dedup": 0.00017558982217539827
+}

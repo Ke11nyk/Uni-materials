@@ -1,0 +1,86 @@
+{
+  "model": "linsvc",
+  "level": "classical",
+  "variant": "raw",
+  "seed": 42,
+  "hyperparams": {
+    "max_features": 100000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "cv_folds": 5,
+    "C": 1.0
+  },
+  "val_f1_by_C": {
+    "0.1": 0.95879,
+    "1.0": 0.96987,
+    "10.0": 0.96969,
+    "100.0": 0.96943
+  },
+  "test": {
+    "accuracy": 0.97286,
+    "precision": 0.9679,
+    "recall": 0.9718,
+    "f1": 0.96985,
+    "f1_macro": 0.97259,
+    "confusion_matrix": [
+      [
+        5041,
+        136
+      ],
+      [
+        119,
+        4101
+      ]
+    ],
+    "roc_auc": 0.99644,
+    "pr_auc": 0.99567
+  },
+  "cv": {
+    "folds": 5,
+    "f1": [
+      0.96645,
+      0.96826,
+      0.96754,
+      0.9696,
+      0.96957
+    ],
+    "f1_mean": 0.96828,
+    "f1_std": 0.00121
+  },
+  "n_train": 43852,
+  "resources": {
+    "tuning_seconds": 240.15,
+    "train": {
+      "seconds": 48.454,
+      "peak_ram_mb": 3471.5,
+      "peak_vram_alloc_mb": 0.0,
+      "peak_vram_reserved_mb": 0.0
+    },
+    "inference": {
+      "seconds": 5.806,
+      "peak_ram_mb": 2301.2,
+      "peak_vram_alloc_mb": 0.0,
+      "peak_vram_reserved_mb": 0.0,
+      "ms_per_sample": 0.6179
+    }
+  },
+  "complexity": {
+    "n_params": 100001,
+    "n_features": 100000,
+    "model_size_mb": 4.19,
+    "needs_gpu": false
+  },
+  "device": {
+    "cpu_count": 12,
+    "ram_total_gb": 15.3,
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0
+  }
+}

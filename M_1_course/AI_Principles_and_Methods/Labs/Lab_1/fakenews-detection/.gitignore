@@ -1,0 +1,6 @@
+data/*.csv
+data/*.parquet
+models/
+results/predictions/
+__pycache__/
+.venv/

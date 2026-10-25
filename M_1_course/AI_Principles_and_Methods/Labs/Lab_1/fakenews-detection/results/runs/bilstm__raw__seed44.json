@@ -1,0 +1,107 @@
+{
+  "model": "bilstm",
+  "level": "deep_learning",
+  "variant": "raw",
+  "seed": 44,
+  "hyperparams": {
+    "vocab_size": 50000,
+    "max_len": 400,
+    "emb_dim": 128,
+    "hidden": 128,
+    "dropout": 0.3,
+    "batch_size": 64,
+    "epochs": 6,
+    "lr": 0.001,
+    "patience": 2
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.29652,
+      "val_f1": 0.94791,
+      "epoch_seconds": 67.58
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.12408,
+      "val_f1": 0.9588,
+      "epoch_seconds": 66.56
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08743,
+      "val_f1": 0.9618,
+      "epoch_seconds": 66.23
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.06873,
+      "val_f1": 0.96697,
+      "epoch_seconds": 67.09
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.05295,
+      "val_f1": 0.96397,
+      "epoch_seconds": 68.09
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.04457,
+      "val_f1": 0.96769,
+      "epoch_seconds": 66.91
+    }
+  ],
+  "best_val_f1": 0.96769,
+  "test": {
+    "accuracy": 0.9718,
+    "precision": 0.95956,
+    "recall": 0.97844,
+    "f1": 0.96891,
+    "f1_macro": 0.97155,
+    "confusion_matrix": [
+      [
+        5003,
+        174
+      ],
+      [
+        91,
+        4129
+      ]
+    ],
+    "roc_auc": 0.99604,
+    "pr_auc": 0.99445
+  },
+  "n_train": 43852,
+  "resources": {
+    "prep_seconds": 22.29,
+    "train": {
+      "seconds": 402.497,
+      "peak_ram_mb": 2843.7,
+      "peak_vram_alloc_mb": 547.3,
+      "peak_vram_reserved_mb": 2270.0
+    },
+    "inference": {
+      "seconds": 1.491,
+      "peak_ram_mb": 2289.4,
+      "peak_vram_alloc_mb": 555.6,
+      "peak_vram_reserved_mb": 2270.0,
+      "ms_per_sample": 0.1587
+    }
+  },
+  "complexity": {
+    "n_params": 6664705,
+    "n_params_embedding": 6400000,
+    "vocab_size": 50000,
+    "model_size_mb": 25.43,
+    "needs_gpu": "бажано"
+  },
+  "device": {
+    "cpu_count": 12,
+    "ram_total_gb": 15.3,
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0
+  }
+}

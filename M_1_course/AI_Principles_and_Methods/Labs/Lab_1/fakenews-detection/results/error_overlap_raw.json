@@ -1,0 +1,10 @@
+{
+  "variant": "raw",
+  "n_test": 9397,
+  "wrong_by_all": 12,
+  "wrong_by_any": 493,
+  "only_logreg_wrong": 6,
+  "only_linsvc_wrong": 5,
+  "only_bilstm_wrong": 175,
+  "only_distilbert_wrong": 46
+}

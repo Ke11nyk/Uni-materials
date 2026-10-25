@@ -1,0 +1,82 @@
+{
+  "model": "distilbert",
+  "level": "transformer",
+  "variant": "clean",
+  "seed": 44,
+  "hyperparams": {
+    "model_name": "distilbert-base-uncased",
+    "max_len": 256,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "epochs": 2,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "fp16": true
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.10503,
+      "val_f1": 0.98727,
+      "epoch_seconds": 554.43
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01984,
+      "val_f1": 0.99085,
+      "epoch_seconds": 553.9
+    }
+  ],
+  "best_val_f1": 0.99085,
+  "test": {
+    "accuracy": 0.99266,
+    "precision": 0.99381,
+    "recall": 0.98981,
+    "f1": 0.99181,
+    "f1_macro": 0.99258,
+    "confusion_matrix": [
+      [
+        5151,
+        26
+      ],
+      [
+        43,
+        4177
+      ]
+    ],
+    "roc_auc": 0.99956,
+    "pr_auc": 0.99949
+  },
+  "n_train": 43852,
+  "truncated_share_train": 0.8027,
+  "resources": {
+    "prep_seconds": 66.81,
+    "train": {
+      "seconds": 1109.0,
+      "peak_ram_mb": 2821.5,
+      "peak_vram_alloc_mb": 1718.4,
+      "peak_vram_reserved_mb": 1846.0
+    },
+    "inference": {
+      "seconds": 25.061,
+      "peak_ram_mb": 1519.1,
+      "peak_vram_alloc_mb": 1058.7,
+      "peak_vram_reserved_mb": 1846.0,
+      "ms_per_sample": 2.6669
+    }
+  },
+  "complexity": {
+    "n_params": 66955010,
+    "model_size_mb": 256.1,
+    "needs_gpu": true
+  },
+  "device": {
+    "cpu_count": 12,
+    "ram_total_gb": 15.3,
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.0
+  }
+}
